@@ -275,6 +275,16 @@ class MessageResponseParsingTestCase(unittest.TestCase):
         assert data.data.unknown == 100
         assert data.data.mixing_valve_position == 0
 
+    def test_parse_aa5_msg_1_single_byte_heatpump(self):
+        data = self._parse_hexlified_raw_message("5c41c9550101dd")
+        assert data.address == "HEATPUMP_1"
+        assert data.cmd == "AA5_RELAYS_MSG"
+        assert data.data.relays.k1
+        assert not data.data.relays.k2
+        assert not data.data.relays.k3
+        assert not data.data.relays.k4
+        assert data.data.unknown is None
+
     def test_parse_aa5_msg_2_heatpump(self):
         data = self._parse_hexlified_raw_message("5c41c9a00200002a")
         assert data.address == "HEATPUMP_1"
