@@ -16,6 +16,7 @@ from typing import Any, Dict, Literal, Optional, Union
 
 from construct import (
     Adapter,
+    BitsInteger,
     BitStruct,
     Bytes,
     Checksum,
@@ -628,6 +629,7 @@ Command = Enum(
     AA5_INPUTS_REQ=0x90,
     AA5_RELAYS_MSG=0x55,
     AA5_SHUNT_MSG=0xA0,
+    MHI_OPDATA_MSG=0x8B,
     STRING_MSG=0xB1,
     HEATPUMP_REQ_73=0x73,
     HEATPUMP_REQ_B7=0xB7,
@@ -730,6 +732,51 @@ AA5Shunt = Struct(
     "mixing_valve_position" / Int8ub,
 )
 
+# Data sent from the indoor unit to a Mitsubishi Heavy Industries based
+# outdoor unit (e.g. AMS 10 / FDCW). The payload is a list of 4 byte MHI
+# "operating data" items, [code][db10][db11][db12], using the same code book
+# as MHI air conditioners (see absalom-muc/MHI-AC-Ctrl).
+MhiOpDataCode = Enum(
+    Int8ub,
+    COMPRESSOR=0x11,
+    TWIN=0x80,  # BT3, heat exchanger in
+    THI_L=0x81,  # BT15, liquid pipe
+    CST=0x83,  # Condensing saturated temperature, derived from BP4
+    TWOUT=0x87,  # BT12, heat exchanger out
+)
+
+MhiOpDataTemperature = Struct(
+    "type" / Int8ub * "0x10 = operating data",
+    "raw" / Int16ul * "Non-linear MHI thermistor scale (~0.29 °C/count at 20-55 °C)",
+)
+
+MhiOpDataCompressor = Struct(
+    "frequency"
+    / BitStruct(
+        "flags" / BitsInteger(4),
+        "value" / BitsInteger(12) * "Compressor frequency in rps x 10",
+    ),
+    "status" / Int8ub * "0x0C running, 0x04 stopped, mirrors first byte of 0x8C",
+)
+
+MhiOpDataItem = Struct(
+    "code" / MhiOpDataCode,
+    "data"
+    / Switch(
+        this.code,
+        {
+            "COMPRESSOR": MhiOpDataCompressor,
+            "TWIN": MhiOpDataTemperature,
+            "THI_L": MhiOpDataTemperature,
+            "CST": MhiOpDataTemperature,
+            "TWOUT": MhiOpDataTemperature,
+        },
+        default=Bytes(3),
+    ),
+)
+
+MhiOpData = GreedyRange(MhiOpDataItem)
+
 ModbusDataValue = Struct("coil_address" / Int16ul, "value" / Bytes(2))
 ModbusData = GreedyRange(ModbusDataValue)
 ModbusReadResp = Struct("coil_address" / Int16ul, "value" / Bytes(4))
@@ -746,6 +793,7 @@ ResponseTypes = {
     "STRING_MSG": StringData,
     "AA5_RELAYS_MSG": AA5Relays,
     "AA5_SHUNT_MSG": AA5Shunt,
+    "MHI_OPDATA_MSG": MhiOpData,
 }
 
 Address = Enum(
