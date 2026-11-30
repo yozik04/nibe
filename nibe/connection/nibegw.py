@@ -720,9 +720,13 @@ AA5Relays = Struct(
         "k4" / Flag * "AA5-X9:8 - ECS40: GP20 pump, POOL40: GP9 pool pump",
         "k3" / Flag * "AA5-X9:6 - ECS40: QN25 mixing valve open, POOL40: QN19 valve",
         "k2" / Flag * "AA5-X9:4 - ECS40: QN25 mixing valve close",
-        "k1" / Flag * "AA5-X9:2 - POOL40: GP10 climate system pump",
+        ("k1" / Flag)
+        * (
+            "AA5-X9:2 - POOL40: GP10 climate system pump; "
+            "AA23-X1:5-6 - HBS 05: EB14 KVR heater"
+        ),
     ),
-    "unknown" / Int8ub,
+    "unknown" / OptionalConstruct(Int8ub),
 )
 
 AA5Shunt = Struct(
