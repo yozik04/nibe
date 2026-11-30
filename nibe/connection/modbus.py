@@ -121,7 +121,9 @@ class Modbus(Connection):
                 else:
                     raise ReadException(f"Unsupported entity type {entity_type}")
 
-            coil_data = self.coil_encoder.decode(coil, result)
+            coil_data = self.coil_encoder.decode(
+                coil, result, low_word_only=coil.f_series_word_collision
+            )
 
             logger.info(coil_data)
             self._heatpump.notify_coil_update(coil_data)

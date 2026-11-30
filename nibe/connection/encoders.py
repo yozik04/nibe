@@ -82,13 +82,28 @@ class CoilDataEncoder(Generic[_RawDataT]):
     def decode_raw_value(self, size: str, raw: _RawDataT) -> int:
         pass
 
-    def decode(self, coil: Coil, raw: _RawDataT) -> CoilData:
-        """Decode coil data from bytes.
+    @abstractmethod
+    def low_word(self, raw: _RawDataT) -> _RawDataT:
+        """Return the first 16-bit word of a word swapped 32-bit raw value."""
 
+    def decode(
+        self, coil: Coil, raw: _RawDataT, *, low_word_only: bool = False
+    ) -> CoilData:
+        """Decode coil data from raw representation.
+
+        :param low_word_only: Decode only the low 16-bit word of a 32-bit value
         :raises DecodeException: If decoding fails"""
         try:
-            value = self.decode_raw_value(coil.size, raw)
-            if is_hitting_integer_limit(coil.size, value):
+            size = coil.size
+            if low_word_only:
+                if not coil.low_word_sufficient:
+                    raise ValueError("Cannot decode 32-bit value from low word only")
+                if not self.word_swap:
+                    raise ValueError("Low word requires word swap to be enabled")
+                size, raw = "u16", self.low_word(raw)
+
+            value = self.decode_raw_value(size, raw)
+            if is_hitting_integer_limit(size, value):
                 value = None
 
             return CoilData.from_raw_value(coil, value)
@@ -120,6 +135,9 @@ class CoilDataEncoderNibeGw(CoilDataEncoder[bytes]):
         ), f"Invalid raw data size: given {len(raw)}, expected at least {parser.sizeof()}"
         value = parser.parse(raw)
         return value
+
+    def low_word(self, raw: bytes) -> bytes:
+        return raw[:2]
 
     def _get_parser(self, size: str) -> Construct:
         if size in ["u32", "s32"] and self.word_swap is None:
@@ -160,6 +178,9 @@ class CoilDataEncoderModbus(CoilDataEncoder[List[SupportsInt]]):
         elif size in ("s16", "u16", "s8", "u8"):
             return [int.from_bytes(raw_bytes[0:2], "little", signed=False)]
         raise ValueError("Unknown coil encoding")
+
+    def low_word(self, raw: List[SupportsInt]) -> List[SupportsInt]:
+        return raw[:1]
 
     def decode_raw_value(self, size: str, raw: List[SupportsInt]) -> int:
         signed = size in ("s32", "s16", "s8")
