@@ -124,6 +124,9 @@ class NibeGW(asyncio.DatagramProtocol, Connection, EventServer, ConnectionStatus
         self._registered_reads = {}
 
         self.coil_encoder = CoilDataEncoderNibeGw(heatpump.word_swap)
+        # 48852 only affects direct reads. LOG.SET broadcasts and writes always
+        # put the low 16-bit word first.
+        self._fixed_order_encoder = CoilDataEncoderNibeGw(word_swap=True)
 
         self.read_coil = retry(
             retry=retry_if_exception_type(ReadIOException),
@@ -357,7 +360,7 @@ class NibeGW(asyncio.DatagramProtocol, Connection, EventServer, ConnectionStatus
                             cmd="MODBUS_WRITE_REQ",
                             data=dict(
                                 coil_address=coil.address,
-                                value=self.coil_encoder.encode(coil_data),
+                                value=self._fixed_order_encoder.encode(coil_data),
                             ),
                         )
                     )
@@ -465,7 +468,7 @@ class NibeGW(asyncio.DatagramProtocol, Connection, EventServer, ConnectionStatus
                         )
                         continue
                     raw_value = raw_value + data.pop(coil_address + 1)
-                coil_data = self.coil_encoder.decode(coil, raw_value)
+                coil_data = self._fixed_order_encoder.decode(coil, raw_value)
                 successful_coil_data.append(coil_data)
             except DecodeException as e:
                 self._on_coil_read_error(coil_address, raw_value, e)
