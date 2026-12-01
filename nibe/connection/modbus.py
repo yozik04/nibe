@@ -1,8 +1,7 @@
 import asyncio
 import logging
-from typing import Optional
 
-from async_modbus import AsyncClient, AsyncTCPClient, modbus_for_url
+from async_modbus import AsyncTCPClient, modbus_for_url
 from tenacity import retry, retry_if_exception_type, stop_after_attempt
 from umodbus.exceptions import ModbusError
 
@@ -72,28 +71,19 @@ class Modbus(Connection):
         except ValueError as exc:
             raise ModbusUrlException(str(exc)) from exc
 
-        self.coil_encoder = CoilDataEncoderModbus(
-            heatpump.word_swap,
-            word_swap_write=self._get_word_swap_write(heatpump, self._client),
-        )
-
-    @staticmethod
-    def _get_word_swap_write(heatpump: HeatPump, client: AsyncClient) -> Optional[bool]:
-        """Get word order to use when writing 32 bit registers.
-
-        S series heat pumps connected over Modbus TCP return 32 bit registers
-        with the low word first, but expect the high word first when they are
-        written. Every other combination, including S series over serial
-        (Modbus RTU), uses the same word order in both directions.
-        """
+        self.coil_encoder = CoilDataEncoderModbus(heatpump.word_swap)
+        # S series over Modbus TCP reads 32-bit registers using word swap, but
+        # expects the high word first when writing. Other pumps and S series
+        # over serial use the same word order in both directions.
         model = heatpump.model
         if (
-            isinstance(client, AsyncTCPClient)
+            isinstance(self._client, AsyncTCPClient)
             and model is not None
             and model.series is Series.S
         ):
-            return False
-        return None
+            self._write_encoder = CoilDataEncoderModbus(word_swap=False)
+        else:
+            self._write_encoder = self.coil_encoder
 
     async def stop(self) -> None:
         await self._client.stream.close()
@@ -158,7 +148,7 @@ class Modbus(Connection):
 
         entity_type, entity_number, entity_count = split_modbus_data(coil)
         try:
-            values = self.coil_encoder.encode(coil_data)
+            values = self._write_encoder.encode(coil_data)
 
             logger.debug("Sending write request")
             async with asyncio.timeout(timeout), self._send_lock:
