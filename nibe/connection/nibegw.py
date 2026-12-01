@@ -124,7 +124,7 @@ class NibeGW(asyncio.DatagramProtocol, Connection, EventServer, ConnectionStatus
         self._registered_reads = {}
 
         self.coil_encoder = CoilDataEncoderNibeGw(heatpump.word_swap)
-        # 48852 only affects direct reads. LOG.SET broadcasts and writes always
+        # Word swap only affects direct reads. LOG.SET broadcasts and writes always
         # put the low 16-bit word first.
         self._fixed_order_encoder = CoilDataEncoderNibeGw(word_swap=True)
 

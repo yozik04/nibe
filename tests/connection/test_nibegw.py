@@ -7,7 +7,7 @@ from unittest.mock import Mock, call
 import pytest
 
 from nibe.coil import CoilData
-from nibe.connection.nibegw import ConnectionStatus, NibeGW, xor8
+from nibe.connection.nibegw import ConnectionStatus, NibeGW
 from nibe.exceptions import NoMappingException, ReadTimeoutException, WriteException
 from nibe.heatpump import HeatPump, Model, ProductInfo
 
@@ -39,29 +39,27 @@ def _enqueue_datagram(nibegw: NibeGW, data: str):
     )
 
 
-def _receive_logset(nibegw: NibeGW, words: list[tuple[int, int]]) -> None:
-    payload = b"".join(
-        address.to_bytes(2, "little") + word.to_bytes(2, "little")
-        for address, word in words
-    )
-    body = bytes((0, 0x20, 0x68, len(payload))) + payload
-    nibegw.datagram_received(
-        b"\x5c" + body + bytes((xor8(body),)), ("127.0.0.1", 12345)
-    )
-
-
 @pytest.mark.parametrize("word_swap", [False, True, None])
 async def test_logset_32bit_word_order_ignores_word_swap(
-    nibegw: NibeGW, heatpump: HeatPump, word_swap: bool | None
+    transport: Mock, word_swap: bool | None
 ):
-    nibegw.coil_encoder.word_swap = word_swap
-    coil = heatpump.get_coil_by_address(43424)
+    # LOG.SET captured from a VVM 320 with 48852 = 0
+    heatpump = HeatPump(Model.VVM320)
+    heatpump.word_swap = word_swap
+    await heatpump.initialize()
+    nibegw = NibeGW(heatpump, "127.0.0.1")
+    nibegw.connection_made(transport)
+    coil = heatpump.get_coil_by_address(44069)
     received = Mock()
     heatpump.subscribe(HeatPump.COIL_UPDATE_EVENT, received)
 
-    _receive_logset(nibegw, [(coil.address, 0x1234), (coil.address + 1, 3)])
+    _enqueue_datagram(
+        nibegw,
+        "5c00206850d4be000025ac089e26ac00008f9c1500909c0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ffff0000ed",
+    )
+    await asyncio.sleep(0)
 
-    received.assert_called_once_with(CoilData(coil, 201268))
+    received.assert_any_call(CoilData(coil, 40456))
 
 
 async def test_read_coil_with_incomplete_broadcast(
@@ -135,10 +133,11 @@ async def test_write_s32_coil_ignores_word_swap(
     coil = heatpump.get_coil_by_address(40940)
 
     _enqueue_datagram(nibegw, "5c00206c01014c")
-    await nibegw.write_coil(CoilData(coil, -10))
+    await nibegw.write_coil(CoilData(coil, -164.0))
 
+    # Write captured from a VVM 320 with 48852 = 0
     transport.sendto.assert_called_once_with(
-        binascii.unhexlify("c06b06ec9f9cffffffbd"), ("127.0.0.1", 10000)
+        binascii.unhexlify("c06b06ec9f98f9ffffbf"), ("127.0.0.1", 10000)
     )
 
 
