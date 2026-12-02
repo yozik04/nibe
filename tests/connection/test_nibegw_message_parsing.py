@@ -269,6 +269,40 @@ class MessageResponseParsingTestCase(unittest.TestCase):
         data = self._parse_hexlified_raw_message("5c0002a003005c5ca1")
         assert data.data.mixing_valve_position == 0x5C
 
+    def test_parse_mhi_opdata_running(self):
+        data = self._parse_hexlified_raw_message(
+            "5c41c98b148010840081108f0083109200871097001101e00ce0"
+        )
+        assert data.address == "HEATPUMP_1"
+        assert data.cmd == "MHI_OPDATA_MSG"
+        assert [item.code for item in data.data] == [
+            "TWIN",
+            "THI_L",
+            "CST",
+            "TWOUT",
+            "COMPRESSOR",
+        ]
+        assert data.data[0].data.type == 0x10
+        assert [item.data.raw for item in data.data[:4]] == [0x84, 0x8F, 0x92, 0x97]
+        assert data.data[4].data.frequency.flags == 0
+        assert data.data[4].data.frequency.value == 480
+        assert data.data[4].data.status == 0x0C
+
+    def test_parse_mhi_opdata_high_frequency(self):
+        data = self._parse_hexlified_raw_message(
+            "5c41c98b148010ac008110ae008310b9008710b7001103020c02"
+        )
+        assert data.data[4].data.frequency.value == 770
+
+    def test_parse_mhi_opdata_stopped_escaped(self):
+        data = self._parse_hexlified_raw_message(
+            "5c41c98b158010790081105c5c0083105a0087107800110000045d"
+        )
+        assert data.data[1].code == "THI_L"
+        assert data.data[1].data.raw == 0x5C
+        assert data.data[4].data.frequency.value == 0
+        assert data.data[4].data.status == 0x04
+
     def test_parse_aa5_msg_2_address_2b(self):
         data = self._parse_hexlified_raw_message("5c002ba0026400ed")
         assert data.address == 0x2B
