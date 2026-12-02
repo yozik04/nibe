@@ -250,6 +250,7 @@
     "files": [
       "f370_f372_f470.json",
       "f730_f750.json",
+      "smo40.json",
       "vvm225_vvm310_vvm320_vvm325_vvm500.json"
     ],
     "data": {
@@ -269,6 +270,26 @@
           "2": "Fan mode 2",
           "3": "Fan mode 3",
           "4": "Fan mode 4"
+        }
+      }
+    }
+  },
+  {
+    "description": "SMO 40 vacation status (s8_vacationStatus in the ModbusManager database, not in its CSV export)",
+    "files": ["smo40.json"],
+    "data": {
+      "43396": {
+        "title": "Vacation status",
+        "info": "Indicates and sets vacation mode on/off",
+        "size": "s8",
+        "factor": 1,
+        "min": 0,
+        "max": 1,
+        "name": "vacation-status-43396",
+        "write": true,
+        "mappings": {
+          "0": "Off",
+          "1": "On"
         }
       }
     }
