@@ -12187,5 +12187,6593 @@
     "factor": 1,
     "name": "aux-ers-fire-place-guard-49430",
     "write": true
+  },
+  "40126": {
+    "title": "BT74",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "bt74-40126"
+  },
+  "40239": {
+    "title": "ACS 310 Accessory Relays",
+    "info": "Indicates the status of the relays of the ACS 310 accessory. The information is binary encoded. B0: relay K1 (QN12). B1: relay K2 (GP12) B2: relay K2 (GP13)",
+    "size": "u8",
+    "factor": 1,
+    "name": "acs-310-accessory-relays-40239"
+  },
+  "40309": {
+    "title": "State nibe smart",
+    "size": "u8",
+    "factor": 1,
+    "name": "state-nibe-smart-40309"
+  },
+  "40313": {
+    "title": "Actual Hot Water Type Controlled By",
+    "info": "Indication of what function sets the current hw type",
+    "size": "s8",
+    "factor": 1,
+    "name": "actual-hot-water-type-controlled-by-40313"
+  },
+  "40892": {
+    "title": "Heat Pump Functionality 2",
+    "info": "Supported functionality of heat pump (bit-coded)",
+    "size": "u32",
+    "factor": 1,
+    "name": "heat-pump-functionality-2-40892"
+  },
+  "40922": {
+    "title": "AZ10 Pump Speed",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "az10-pump-speed-40922"
+  },
+  "40923": {
+    "title": "AZ10 Fan Speed",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "az10-fan-speed-40923"
+  },
+  "40965": {
+    "title": "Failed EE-writings. Is never reset.",
+    "size": "u32",
+    "factor": 1,
+    "min": 0.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "failed-ee-writings-is-never-reset-40965"
+  },
+  "40967": {
+    "title": "Failed EE-writings. Resets at restart.",
+    "size": "u32",
+    "factor": 1,
+    "name": "failed-ee-writings-resets-at-restart-40967"
+  },
+  "40969": {
+    "title": "EE-writing tries. Is never reset.",
+    "size": "u32",
+    "factor": 1,
+    "min": 0.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "ee-writing-tries-is-never-reset-40969"
+  },
+  "40971": {
+    "title": "EE-writing tries. Resets at restart.",
+    "size": "u32",
+    "factor": 1,
+    "name": "ee-writing-tries-resets-at-restart-40971"
+  },
+  "41009": {
+    "title": "EB101 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb101-f2120-defrost-index-41009"
+  },
+  "41010": {
+    "title": "EB101 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-ssh-sp-41010"
+  },
+  "41011": {
+    "title": "EB101 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-ssh-act-41011"
+  },
+  "41012": {
+    "title": "EB101 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-ssh-error-41012"
+  },
+  "41013": {
+    "title": "EB101 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-tempref-41013"
+  },
+  "41014": {
+    "title": "EB101 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-te-sp-41014"
+  },
+  "41015": {
+    "title": "EB101 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-te-pv-41015"
+  },
+  "41016": {
+    "title": "EB101 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-eev-te-error-41016"
+  },
+  "41017": {
+    "title": "EB101 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb101-eev-valve-pos-41017"
+  },
+  "41018": {
+    "title": "EB101 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-ssh-sp-41018"
+  },
+  "41019": {
+    "title": "EB101 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-ssh-act-41019"
+  },
+  "41020": {
+    "title": "EB101 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-ssh-error-41020"
+  },
+  "41021": {
+    "title": "EB101 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-tempref-41021"
+  },
+  "41022": {
+    "title": "EB101 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-te-sp-41022"
+  },
+  "41023": {
+    "title": "EB101 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-te-pv-41023"
+  },
+  "41024": {
+    "title": "EB101 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb101-evi-te-error-41024"
+  },
+  "41025": {
+    "title": "EB101 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb101-evi-valve-pos-41025"
+  },
+  "41289": {
+    "title": "Cost -",
+    "size": "u16",
+    "factor": 1,
+    "name": "cost-41289"
+  },
+  "41290": {
+    "title": "Cost -",
+    "size": "u16",
+    "factor": 1,
+    "name": "cost-41290"
+  },
+  "41291": {
+    "title": "Cost -",
+    "size": "u16",
+    "factor": 1,
+    "name": "cost-41291"
+  },
+  "41292": {
+    "title": "Smart energy source, cost OPT10 addition",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-opt10-addition-41292"
+  },
+  "41293": {
+    "title": "Smart energy source, cost ext step addition",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-ext-step-addition-41293"
+  },
+  "41294": {
+    "title": "Smart energy source, cost int step addition",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-int-step-addition-41294"
+  },
+  "41295": {
+    "title": "Smart energy source, cost shunted addition",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-shunted-addition-41295"
+  },
+  "41296": {
+    "title": "Smart energy source, cost priority addition",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-priority-addition-41296"
+  },
+  "41297": {
+    "title": "Smart energy source, cost S8 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s8-ep15-41297"
+  },
+  "41298": {
+    "title": "Smart energy source, cost S7 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s7-ep15-41298"
+  },
+  "41299": {
+    "title": "Smart energy source, cost S6 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s6-ep15-41299"
+  },
+  "41300": {
+    "title": "Smart energy source, cost S5 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s5-ep15-41300"
+  },
+  "41301": {
+    "title": "Smart energy source, cost S4 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s4-ep15-41301"
+  },
+  "41302": {
+    "title": "Smart energy source, cost S3 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s3-ep15-41302"
+  },
+  "41303": {
+    "title": "Smart energy source, cost S2 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s2-ep15-41303"
+  },
+  "41304": {
+    "title": "Smart energy source, cost S1 EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s1-ep15-41304"
+  },
+  "41305": {
+    "title": "Smart energy source, cost M EP15",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-m-ep15-41305"
+  },
+  "41306": {
+    "title": "Smart energy source, cost S8 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s8-ep14-41306"
+  },
+  "41307": {
+    "title": "Smart energy source, cost S7 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s7-ep14-41307"
+  },
+  "41308": {
+    "title": "Smart energy source, cost S6 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s6-ep14-41308"
+  },
+  "41309": {
+    "title": "Smart energy source, cost S5 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s5-ep14-41309"
+  },
+  "41310": {
+    "title": "Smart energy source, cost S4 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s4-ep14-41310"
+  },
+  "41311": {
+    "title": "Smart energy source, cost S3 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s3-ep14-41311"
+  },
+  "41312": {
+    "title": "Smart energy source, cost S2 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s2-ep14-41312"
+  },
+  "41313": {
+    "title": "Smart energy source, cost S1 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s1-ep14-41313"
+  },
+  "41314": {
+    "title": "Smart energy source, cost M EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-m-ep14-41314"
+  },
+  "41315": {
+    "title": "Prio nbr -",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-41315"
+  },
+  "41316": {
+    "title": "Prio nbr -",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-41316"
+  },
+  "41317": {
+    "title": "Prio nbr -",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-41317"
+  },
+  "41318": {
+    "title": "Prio nbr OPT10 addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-opt10-addition-41318"
+  },
+  "41319": {
+    "title": "Prio nbr ext step addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-ext-step-addition-41319"
+  },
+  "41320": {
+    "title": "Prio nbr int step addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-int-step-addition-41320"
+  },
+  "41321": {
+    "title": "Prio nbr shunted addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-shunted-addition-41321"
+  },
+  "41322": {
+    "title": "Prio nbr priority addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-priority-addition-41322"
+  },
+  "41323": {
+    "title": "Prio nbr S8 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s8-ep15-41323"
+  },
+  "41324": {
+    "title": "Prio nbr S7 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s7-ep15-41324"
+  },
+  "41325": {
+    "title": "Prio nbr S6 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s6-ep15-41325"
+  },
+  "41326": {
+    "title": "Prio nbr S5 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s5-ep15-41326"
+  },
+  "41327": {
+    "title": "Prio nbr S4 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s4-ep15-41327"
+  },
+  "41328": {
+    "title": "Prio nbr S3 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s3-ep15-41328"
+  },
+  "41329": {
+    "title": "Prio nbr S2 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s2-ep15-41329"
+  },
+  "41330": {
+    "title": "Prio nbr S1 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s1-ep15-41330"
+  },
+  "41331": {
+    "title": "Prio nbr M EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-m-ep15-41331"
+  },
+  "41332": {
+    "title": "Prio nbr S8 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s8-ep14-41332"
+  },
+  "41333": {
+    "title": "Prio nbr S7 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s7-ep14-41333"
+  },
+  "41334": {
+    "title": "Prio nbr S6 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s6-ep14-41334"
+  },
+  "41335": {
+    "title": "Prio nbr S5 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s5-ep14-41335"
+  },
+  "41336": {
+    "title": "Prio nbr S4 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s4-ep14-41336"
+  },
+  "41337": {
+    "title": "Prio nbr S3 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s3-ep14-41337"
+  },
+  "41338": {
+    "title": "Prio nbr S2 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s2-ep14-41338"
+  },
+  "41339": {
+    "title": "Prio nbr S1 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-s1-ep14-41339"
+  },
+  "41340": {
+    "title": "Prio nbr M EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "prio-nbr-m-ep14-41340"
+  },
+  "41360": {
+    "title": "Smart energy source, source prio 7",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-7-41360"
+  },
+  "41361": {
+    "title": "Smart energy source, source prio 6",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-6-41361"
+  },
+  "41362": {
+    "title": "Smart energy source, source prio 5",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-5-41362"
+  },
+  "41363": {
+    "title": "Smart energy source, source prio 4",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-4-41363"
+  },
+  "41364": {
+    "title": "Smart energy source, source prio 3",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-3-41364"
+  },
+  "41365": {
+    "title": "Smart energy source, source prio 2",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-2-41365"
+  },
+  "41366": {
+    "title": "Smart energy source, source prio 1",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-energy-source-source-prio-1-41366"
+  },
+  "41370": {
+    "title": "Allow of source OPT10 addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-opt10-addition-41370"
+  },
+  "41371": {
+    "title": "Allow of source ext step addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-ext-step-addition-41371"
+  },
+  "41372": {
+    "title": "Allow of source int step addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-int-step-addition-41372"
+  },
+  "41373": {
+    "title": "Allow of source shunted addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-shunted-addition-41373"
+  },
+  "41374": {
+    "title": "Allow of source priority addition",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-priority-addition-41374"
+  },
+  "41375": {
+    "title": "Allow of source S8 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s8-ep15-41375"
+  },
+  "41376": {
+    "title": "Allow of source S7 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s7-ep15-41376"
+  },
+  "41377": {
+    "title": "Allow of source S6 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s6-ep15-41377"
+  },
+  "41378": {
+    "title": "Allow of source S5 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s5-ep15-41378"
+  },
+  "41379": {
+    "title": "Allow of source S4 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s4-ep15-41379"
+  },
+  "41380": {
+    "title": "Allow of source S3 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s3-ep15-41380"
+  },
+  "41381": {
+    "title": "Allow of source S2 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s2-ep15-41381"
+  },
+  "41382": {
+    "title": "Allow of source S1 EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s1-ep15-41382"
+  },
+  "41383": {
+    "title": "Allow of source M EP15",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-m-ep15-41383"
+  },
+  "41384": {
+    "title": "Allow of source S8 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s8-ep14-41384"
+  },
+  "41385": {
+    "title": "Allow of source S7 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s7-ep14-41385"
+  },
+  "41386": {
+    "title": "Allow of source S6 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s6-ep14-41386"
+  },
+  "41387": {
+    "title": "Allow of source S5 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s5-ep14-41387"
+  },
+  "41388": {
+    "title": "Allow of source S4 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s4-ep14-41388"
+  },
+  "41389": {
+    "title": "Allow of source S3 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s3-ep14-41389"
+  },
+  "41390": {
+    "title": "Allow of source S2 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s2-ep14-41390"
+  },
+  "41391": {
+    "title": "Allow of source S1 EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-s1-ep14-41391"
+  },
+  "41392": {
+    "title": "Allow of source M EP14",
+    "size": "u8",
+    "factor": 1,
+    "name": "allow-of-source-m-ep14-41392"
+  },
+  "41407": {
+    "title": "Energy source prio 7, start DM",
+    "info": "Energy source prio7, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-7-start-dm-41407"
+  },
+  "41409": {
+    "title": "Energy source prio 6, start DM",
+    "info": "Energy source prio6, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-6-start-dm-41409"
+  },
+  "41411": {
+    "title": "Energy source prio 5, start DM",
+    "info": "Energy source prio5, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-5-start-dm-41411"
+  },
+  "41413": {
+    "title": "Energy source prio 4, start DM",
+    "info": "Energy source prio4, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-4-start-dm-41413"
+  },
+  "41415": {
+    "title": "Energy source prio 3, start DM",
+    "info": "Energy source prio3, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-3-start-dm-41415"
+  },
+  "41417": {
+    "title": "Energy source prio 2, start DM",
+    "info": "Energy source prio2, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-2-start-dm-41417"
+  },
+  "41419": {
+    "title": "Energy source prio 1, start DM",
+    "info": "Energy source prio 1, start DM",
+    "size": "s32",
+    "factor": 1,
+    "name": "energy-source-prio-1-start-dm-41419"
+  },
+  "41423": {
+    "title": "To shorten time between calc of prio list, test mode",
+    "size": "u8",
+    "factor": 1,
+    "name": "to-shorten-time-between-calc-of-prio-list-test-mode-41423",
+    "write": true
+  },
+  "41436": {
+    "title": "Temp. Lux Force Set",
+    "size": "u8",
+    "factor": 1,
+    "name": "temp-lux-force-set-41436"
+  },
+  "41437": {
+    "title": "Smart energy source, cost S8 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s8-ep14-41437"
+  },
+  "41438": {
+    "title": "Smart energy source, cost S7 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s7-ep14-41438"
+  },
+  "41439": {
+    "title": "Smart energy source, cost S6 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s6-ep14-41439"
+  },
+  "41440": {
+    "title": "Smart energy source, cost S5 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s5-ep14-41440"
+  },
+  "41441": {
+    "title": "Smart energy source, cost S4 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s4-ep14-41441"
+  },
+  "41442": {
+    "title": "Smart energy source, cost S3 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s3-ep14-41442"
+  },
+  "41443": {
+    "title": "Smart energy source, cost S2 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s2-ep14-41443"
+  },
+  "41444": {
+    "title": "Smart energy source, cost S1 EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-s1-ep14-41444"
+  },
+  "41445": {
+    "title": "Smart energy source, cost M EP14",
+    "size": "u16",
+    "factor": 1,
+    "name": "smart-energy-source-cost-m-ep14-41445"
+  },
+  "41476": {
+    "title": "EB108 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb108-f2120-defrost-index-41476"
+  },
+  "41477": {
+    "title": "EB108 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-ssh-sp-41477"
+  },
+  "41478": {
+    "title": "EB108 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-ssh-act-41478"
+  },
+  "41479": {
+    "title": "EB108 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-ssh-error-41479"
+  },
+  "41480": {
+    "title": "EB108 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-tempref-41480"
+  },
+  "41481": {
+    "title": "EB108 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-te-sp-41481"
+  },
+  "41482": {
+    "title": "EB108 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-te-pv-41482"
+  },
+  "41483": {
+    "title": "EB108 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-eev-te-error-41483"
+  },
+  "41484": {
+    "title": "EB108 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb108-eev-valve-pos-41484"
+  },
+  "41485": {
+    "title": "EB108 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-ssh-sp-41485"
+  },
+  "41486": {
+    "title": "EB108 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-ssh-act-41486"
+  },
+  "41487": {
+    "title": "EB108 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-ssh-error-41487"
+  },
+  "41488": {
+    "title": "EB108 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-tempref-41488"
+  },
+  "41489": {
+    "title": "EB108 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-te-sp-41489"
+  },
+  "41490": {
+    "title": "EB108 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-te-pv-41490"
+  },
+  "41491": {
+    "title": "EB108 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb108-evi-te-error-41491"
+  },
+  "41492": {
+    "title": "EB108 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb108-evi-valve-pos-41492"
+  },
+  "41501": {
+    "title": "EB107 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb107-f2120-defrost-index-41501"
+  },
+  "41502": {
+    "title": "EB107 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-ssh-sp-41502"
+  },
+  "41503": {
+    "title": "EB107 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-ssh-act-41503"
+  },
+  "41504": {
+    "title": "EB107 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-ssh-error-41504"
+  },
+  "41505": {
+    "title": "EB107 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-tempref-41505"
+  },
+  "41506": {
+    "title": "EB107 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-te-sp-41506"
+  },
+  "41507": {
+    "title": "EB107 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-te-pv-41507"
+  },
+  "41508": {
+    "title": "EB107 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-eev-te-error-41508"
+  },
+  "41509": {
+    "title": "EB107 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb107-eev-valve-pos-41509"
+  },
+  "41510": {
+    "title": "EB107 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-ssh-sp-41510"
+  },
+  "41511": {
+    "title": "EB107 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-ssh-act-41511"
+  },
+  "41512": {
+    "title": "EB107 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-ssh-error-41512"
+  },
+  "41513": {
+    "title": "EB107 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-tempref-41513"
+  },
+  "41514": {
+    "title": "EB107 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-te-sp-41514"
+  },
+  "41515": {
+    "title": "EB107 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-te-pv-41515"
+  },
+  "41516": {
+    "title": "EB107 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb107-evi-te-error-41516"
+  },
+  "41517": {
+    "title": "EB107 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb107-evi-valve-pos-41517"
+  },
+  "41526": {
+    "title": "EB106 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb106-f2120-defrost-index-41526"
+  },
+  "41527": {
+    "title": "EB106 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-ssh-sp-41527"
+  },
+  "41528": {
+    "title": "EB106 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-ssh-act-41528"
+  },
+  "41529": {
+    "title": "EB106 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-ssh-error-41529"
+  },
+  "41530": {
+    "title": "EB106 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-tempref-41530"
+  },
+  "41531": {
+    "title": "EB106 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-te-sp-41531"
+  },
+  "41532": {
+    "title": "EB106 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-te-pv-41532"
+  },
+  "41533": {
+    "title": "EB106 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-eev-te-error-41533"
+  },
+  "41534": {
+    "title": "EB106 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb106-eev-valve-pos-41534"
+  },
+  "41535": {
+    "title": "EB106 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-ssh-sp-41535"
+  },
+  "41536": {
+    "title": "EB106 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-ssh-act-41536"
+  },
+  "41537": {
+    "title": "EB106 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-ssh-error-41537"
+  },
+  "41538": {
+    "title": "EB106 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-tempref-41538"
+  },
+  "41539": {
+    "title": "EB106 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-te-sp-41539"
+  },
+  "41540": {
+    "title": "EB106 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-te-pv-41540"
+  },
+  "41541": {
+    "title": "EB106 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb106-evi-te-error-41541"
+  },
+  "41542": {
+    "title": "EB106 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb106-evi-valve-pos-41542"
+  },
+  "41551": {
+    "title": "EB105 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb105-f2120-defrost-index-41551"
+  },
+  "41552": {
+    "title": "EB105 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-ssh-sp-41552"
+  },
+  "41553": {
+    "title": "EB105 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-ssh-act-41553"
+  },
+  "41554": {
+    "title": "EB105 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-ssh-error-41554"
+  },
+  "41555": {
+    "title": "EB105 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-tempref-41555"
+  },
+  "41556": {
+    "title": "EB105 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-te-sp-41556"
+  },
+  "41557": {
+    "title": "EB105 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-te-pv-41557"
+  },
+  "41558": {
+    "title": "EB105 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-eev-te-error-41558"
+  },
+  "41559": {
+    "title": "EB105 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb105-eev-valve-pos-41559"
+  },
+  "41560": {
+    "title": "EB105 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-ssh-sp-41560"
+  },
+  "41561": {
+    "title": "EB105 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-ssh-act-41561"
+  },
+  "41562": {
+    "title": "EB105 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-ssh-error-41562"
+  },
+  "41563": {
+    "title": "EB105 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-tempref-41563"
+  },
+  "41564": {
+    "title": "EB105 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-te-sp-41564"
+  },
+  "41565": {
+    "title": "EB105 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-te-pv-41565"
+  },
+  "41566": {
+    "title": "EB105 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb105-evi-te-error-41566"
+  },
+  "41567": {
+    "title": "EB105 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb105-evi-valve-pos-41567"
+  },
+  "41576": {
+    "title": "EB104 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb104-f2120-defrost-index-41576"
+  },
+  "41577": {
+    "title": "EB104 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-ssh-sp-41577"
+  },
+  "41578": {
+    "title": "EB104 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-ssh-act-41578"
+  },
+  "41579": {
+    "title": "EB104 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-ssh-error-41579"
+  },
+  "41580": {
+    "title": "EB104 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-tempref-41580"
+  },
+  "41581": {
+    "title": "EB104 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-te-sp-41581"
+  },
+  "41582": {
+    "title": "EB104 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-te-pv-41582"
+  },
+  "41583": {
+    "title": "EB104 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-eev-te-error-41583"
+  },
+  "41584": {
+    "title": "EB104 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb104-eev-valve-pos-41584"
+  },
+  "41585": {
+    "title": "EB104 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-ssh-sp-41585"
+  },
+  "41586": {
+    "title": "EB104 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-ssh-act-41586"
+  },
+  "41587": {
+    "title": "EB104 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-ssh-error-41587"
+  },
+  "41588": {
+    "title": "EB104 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-tempref-41588"
+  },
+  "41589": {
+    "title": "EB104 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-te-sp-41589"
+  },
+  "41590": {
+    "title": "EB104 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-te-pv-41590"
+  },
+  "41591": {
+    "title": "EB104 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb104-evi-te-error-41591"
+  },
+  "41592": {
+    "title": "EB104 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb104-evi-valve-pos-41592"
+  },
+  "41601": {
+    "title": "EB103 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb103-f2120-defrost-index-41601"
+  },
+  "41602": {
+    "title": "EB103 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-ssh-sp-41602"
+  },
+  "41603": {
+    "title": "EB103 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-ssh-act-41603"
+  },
+  "41604": {
+    "title": "EB103 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-ssh-error-41604"
+  },
+  "41605": {
+    "title": "EB103 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-tempref-41605"
+  },
+  "41606": {
+    "title": "EB103 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-te-sp-41606"
+  },
+  "41607": {
+    "title": "EB103 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-te-pv-41607"
+  },
+  "41608": {
+    "title": "EB103 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-eev-te-error-41608"
+  },
+  "41609": {
+    "title": "EB103 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb103-eev-valve-pos-41609"
+  },
+  "41610": {
+    "title": "EB103 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-ssh-sp-41610"
+  },
+  "41611": {
+    "title": "EB103 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-ssh-act-41611"
+  },
+  "41612": {
+    "title": "EB103 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-ssh-error-41612"
+  },
+  "41613": {
+    "title": "EB103 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-tempref-41613"
+  },
+  "41614": {
+    "title": "EB103 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-te-sp-41614"
+  },
+  "41615": {
+    "title": "EB103 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-te-pv-41615"
+  },
+  "41616": {
+    "title": "EB103 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb103-evi-te-error-41616"
+  },
+  "41617": {
+    "title": "EB103 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb103-evi-valve-pos-41617"
+  },
+  "41626": {
+    "title": "EB102 F2120 Defrost Index",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb102-f2120-defrost-index-41626"
+  },
+  "41627": {
+    "title": "EB102 EEV-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-ssh-sp-41627"
+  },
+  "41628": {
+    "title": "EB102 EEV-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-ssh-act-41628"
+  },
+  "41629": {
+    "title": "EB102 EEV-ssh-error",
+    "info": "2537 eev temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-ssh-error-41629"
+  },
+  "41630": {
+    "title": "EB102 EEV-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-tempref-41630"
+  },
+  "41631": {
+    "title": "EB102 EEV-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-te-sp-41631"
+  },
+  "41632": {
+    "title": "EB102 EEV-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-te-pv-41632"
+  },
+  "41633": {
+    "title": "EB102 EEV-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-eev-te-error-41633"
+  },
+  "41634": {
+    "title": "EB102 EEV-valve-pos",
+    "info": "eev status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb102-eev-valve-pos-41634"
+  },
+  "41635": {
+    "title": "EB102 EVI-ssh-sp",
+    "info": "2535 superheat reference",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-ssh-sp-41635"
+  },
+  "41636": {
+    "title": "EB102 EVI-ssh-act",
+    "info": "2536 (pressure as temp.) - evaptor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-ssh-act-41636"
+  },
+  "41637": {
+    "title": "EB102 EVI-ssh-error",
+    "info": "2537 evi temp. sensor",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-ssh-error-41637"
+  },
+  "41638": {
+    "title": "EB102 EVI-tempRef",
+    "info": "2542 % open valve",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-tempref-41638"
+  },
+  "41639": {
+    "title": "EB102 EVI-te-sp",
+    "info": "2543 pressure transmitter pressure",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-te-sp-41639"
+  },
+  "41640": {
+    "title": "EB102 EVI-te-pv",
+    "info": "2544 pressure transmitter pressure converted to temp.",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-te-pv-41640"
+  },
+  "41641": {
+    "title": "EB102 EVI-te-error",
+    "info": "50033 average opening percent",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "eb102-evi-te-error-41641"
+  },
+  "41642": {
+    "title": "EB102 EVI-valve-pos",
+    "info": "evi status",
+    "size": "u16",
+    "factor": 1,
+    "name": "eb102-evi-valve-pos-41642"
+  },
+  "41708": {
+    "title": "EB108 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb108-is-one-phase-41708"
+  },
+  "41709": {
+    "title": "EB108",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb108-41709"
+  },
+  "41710": {
+    "title": "EB107 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb107-is-one-phase-41710"
+  },
+  "41711": {
+    "title": "EB107",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb107-41711"
+  },
+  "41712": {
+    "title": "EB106 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb106-is-one-phase-41712"
+  },
+  "41713": {
+    "title": "EB106",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb106-41713"
+  },
+  "41714": {
+    "title": "EB105 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb105-is-one-phase-41714"
+  },
+  "41715": {
+    "title": "EB105",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb105-41715"
+  },
+  "41716": {
+    "title": "EB104 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb104-is-one-phase-41716"
+  },
+  "41717": {
+    "title": "EB104",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb104-41717"
+  },
+  "41718": {
+    "title": "EB103 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb103-is-one-phase-41718"
+  },
+  "41719": {
+    "title": "EB103",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb103-41719"
+  },
+  "41720": {
+    "title": "EB102 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb102-is-one-phase-41720"
+  },
+  "41721": {
+    "title": "EB102",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb102-41721"
+  },
+  "41722": {
+    "title": "EB101 is One Phase",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb101-is-one-phase-41722"
+  },
+  "41723": {
+    "title": "EB101",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb101-41723"
+  },
+  "41792": {
+    "title": "EB108 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb108-f2120-cool-status-41792"
+  },
+  "41796": {
+    "title": "EB107 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb107-f2120-cool-status-41796"
+  },
+  "41800": {
+    "title": "EB106 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb106-f2120-cool-status-41800"
+  },
+  "41804": {
+    "title": "EB105 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb105-f2120-cool-status-41804"
+  },
+  "41808": {
+    "title": "EB104 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb104-f2120-cool-status-41808"
+  },
+  "41812": {
+    "title": "EB103 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb103-f2120-cool-status-41812"
+  },
+  "41816": {
+    "title": "EB102 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb102-f2120-cool-status-41816"
+  },
+  "41820": {
+    "title": "EB101 F2120 Cool Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb101-f2120-cool-status-41820"
+  },
+  "41834": {
+    "title": "F21x0 High Temp Heating",
+    "unit": "\u00b0C",
+    "size": "s8",
+    "factor": 1,
+    "name": "f21x0-high-temp-heating-41834"
+  },
+  "41835": {
+    "title": "F21x0 Low Temp Heating",
+    "unit": "\u00b0C",
+    "size": "s8",
+    "factor": 1,
+    "name": "f21x0-low-temp-heating-41835"
+  },
+  "41836": {
+    "title": "F21x0 High Temp Heating",
+    "unit": "\u00b0C",
+    "size": "s8",
+    "factor": 1,
+    "name": "f21x0-high-temp-heating-41836"
+  },
+  "41837": {
+    "title": "F21x0 Low Temp Cooling",
+    "unit": "\u00b0C",
+    "size": "s8",
+    "factor": 1,
+    "name": "f21x0-low-temp-cooling-41837"
+  },
+  "41923": {
+    "title": "BF1 Estimated Flow Heat",
+    "unit": "l/m",
+    "size": "s16",
+    "factor": 10,
+    "name": "bf1-estimated-flow-heat-41923"
+  },
+  "41924": {
+    "title": "BF1 Estimated Flow HW",
+    "unit": "l/m",
+    "size": "s16",
+    "factor": 10,
+    "name": "bf1-estimated-flow-hw-41924"
+  },
+  "41970": {
+    "title": "AA23-BE5 Max Com Percentage 10",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-10-41970"
+  },
+  "41971": {
+    "title": "AA23-BE5 Max Com Percentage 9",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-9-41971"
+  },
+  "41972": {
+    "title": "AA23-BE5 Max Com Percentage 8",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-8-41972"
+  },
+  "41973": {
+    "title": "AA23-BE5 Max Com Percentage 7",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-7-41973"
+  },
+  "41974": {
+    "title": "AA23-BE5 Max Com Percentage 6",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-6-41974"
+  },
+  "41975": {
+    "title": "AA23-BE5 Max Com Percentage 5",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-5-41975"
+  },
+  "41976": {
+    "title": "AA23-BE5 Max Com Percentage 4",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-4-41976"
+  },
+  "41977": {
+    "title": "AA23-BE5 Max Com Percentage 3",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-3-41977"
+  },
+  "41978": {
+    "title": "AA23-BE5 Max Com Percentage 2",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-2-41978"
+  },
+  "41979": {
+    "title": "AA23-BE5 Max Com Percentage 1",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "name": "aa23-be5-max-com-percentage-1-41979"
+  },
+  "42039": {
+    "title": "EB108",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb108-42039"
+  },
+  "42041": {
+    "title": "EB108",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb108-42041"
+  },
+  "42043": {
+    "title": "EB107",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb107-42043"
+  },
+  "42045": {
+    "title": "EB107",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb107-42045"
+  },
+  "42047": {
+    "title": "EB106",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb106-42047"
+  },
+  "42049": {
+    "title": "EB106",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb106-42049"
+  },
+  "42051": {
+    "title": "EB105",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb105-42051"
+  },
+  "42053": {
+    "title": "EB105",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb105-42053"
+  },
+  "42055": {
+    "title": "EB104",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb104-42055"
+  },
+  "42057": {
+    "title": "EB104",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb104-42057"
+  },
+  "42059": {
+    "title": "EB103",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb103-42059"
+  },
+  "42061": {
+    "title": "EB103",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb103-42061"
+  },
+  "42063": {
+    "title": "EB102",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb102-42063"
+  },
+  "42065": {
+    "title": "EB102",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb102-42065"
+  },
+  "42067": {
+    "title": "EB101",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb101-42067"
+  },
+  "42069": {
+    "title": "EB101",
+    "unit": "h",
+    "size": "u32",
+    "factor": 1,
+    "name": "eb101-42069"
+  },
+  "42102": {
+    "title": "PV Panel Max Compressor Power",
+    "unit": "W",
+    "size": "u16",
+    "factor": 1,
+    "name": "pv-panel-max-compressor-power-42102"
+  },
+  "42103": {
+    "title": "Smart Control / Smart Price Adaption - Hour for Periodic Inc",
+    "unit": "1",
+    "size": "u8",
+    "factor": 1,
+    "name": "smart-control-smart-price-adaption-hour-for-periodic-inc-42103"
+  },
+  "42108": {
+    "title": "Estimated power consumption at DUT",
+    "info": "Estimated power consumption at DUT",
+    "unit": "W",
+    "size": "s32",
+    "factor": 1,
+    "min": 0.0,
+    "max": 100000000.0,
+    "default": 0.0,
+    "name": "estimated-power-consumption-at-dut-42108"
+  },
+  "42110": {
+    "title": "W1",
+    "info": "Estimated power consumption, W1",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "w1-42110"
+  },
+  "42112": {
+    "title": "W2",
+    "info": "Estimated power consumption, W2",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "w2-42112"
+  },
+  "42114": {
+    "title": "P11",
+    "info": "Estimated power consumption, P11",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "p11-42114"
+  },
+  "42116": {
+    "title": "P12",
+    "info": "Estimated power consumption, P12",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "p12-42116"
+  },
+  "42118": {
+    "title": "P21",
+    "info": "Estimated power consumption, P21",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "p21-42118"
+  },
+  "42120": {
+    "title": "P22",
+    "info": "Estimated power consumption, P22",
+    "size": "s32",
+    "factor": 1,
+    "min": -2147483647.0,
+    "max": 2147483647.0,
+    "default": 0.0,
+    "name": "p22-42120"
+  },
+  "42122": {
+    "title": "Pxv1",
+    "info": "Estimated power consumption, Pxv1",
+    "size": "s32",
+    "factor": 1,
+    "name": "pxv1-42122"
+  },
+  "42124": {
+    "title": "Pxv2",
+    "info": "Estimated power consumption, Pxv2",
+    "size": "s32",
+    "factor": 1,
+    "name": "pxv2-42124"
+  },
+  "42126": {
+    "title": "Pv",
+    "info": "Estimated power consumption, Pv",
+    "size": "s32",
+    "factor": 1,
+    "name": "pv-42126"
+  },
+  "42180": {
+    "title": "EB108-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb108-ep14-fan-heater-status-42180"
+  },
+  "42210": {
+    "title": "EB107-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb107-ep14-fan-heater-status-42210"
+  },
+  "42240": {
+    "title": "EB106-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb106-ep14-fan-heater-status-42240"
+  },
+  "42270": {
+    "title": "EB105-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb105-ep14-fan-heater-status-42270"
+  },
+  "42300": {
+    "title": "EB104-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb104-ep14-fan-heater-status-42300"
+  },
+  "42330": {
+    "title": "EB103-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb103-ep14-fan-heater-status-42330"
+  },
+  "42360": {
+    "title": "EB102-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb102-ep14-fan-heater-status-42360"
+  },
+  "42390": {
+    "title": "EB101-EP14-Fan Heater Status",
+    "size": "u8",
+    "factor": 1,
+    "name": "eb101-ep14-fan-heater-status-42390"
+  },
+  "43109": {
+    "title": "Actual Hot Water Type",
+    "info": "Actual current Hot Water Type",
+    "size": "s8",
+    "factor": 1,
+    "name": "actual-hot-water-type-43109"
+  },
+  "43115": {
+    "title": "Currently Selected Hw Charge Temp",
+    "info": "Depends on luxury hw and so on",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "currently-selected-hw-charge-temp-43115"
+  },
+  "43389": {
+    "title": "Temp. Lux Status",
+    "info": "Indicates if temporary Lux is activated",
+    "size": "u8",
+    "factor": 1,
+    "name": "temp-lux-status-43389"
+  },
+  "43396": {
+    "title": "Vacation status",
+    "info": "Indicates and sets vacation mode on/off",
+    "size": "s8",
+    "factor": 1,
+    "name": "vacation-status-43396",
+    "write": true
+  },
+  "43399": {
+    "title": "Demo Mode",
+    "size": "u8",
+    "factor": 1,
+    "name": "demo-mode-43399"
+  },
+  "43525": {
+    "title": "Status Info",
+    "info": "Bit-coded status information",
+    "size": "u32",
+    "factor": 1,
+    "name": "status-info-43525"
+  },
+  "43527": {
+    "title": "Heat Pump Functionality 0",
+    "info": "Supported functionality of heat pump (bit-coded)",
+    "size": "u32",
+    "factor": 1,
+    "name": "heat-pump-functionality-0-43527"
+  },
+  "43529": {
+    "title": "Activated Slaves",
+    "info": "Bit-coded list of activated slaves",
+    "size": "u16",
+    "factor": 1,
+    "name": "activated-slaves-43529"
+  },
+  "43532": {
+    "title": "Heat Pump Functionality 1",
+    "info": "Supported functionality of heat pump (bit-coded)",
+    "size": "u32",
+    "factor": 1,
+    "name": "heat-pump-functionality-1-43532"
+  },
+  "44262": {
+    "title": "Blocked compressors",
+    "info": "Bit-coded list of blocked compressors ",
+    "size": "u32",
+    "factor": 1,
+    "name": "blocked-compressors-44262"
+  },
+  "44502": {
+    "title": "EB108-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb108-ep14-high-pressure-sensor-raw-value-44502"
+  },
+  "44530": {
+    "title": "EB107-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb107-ep14-high-pressure-sensor-raw-value-44530"
+  },
+  "44558": {
+    "title": "EB106-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb106-ep14-high-pressure-sensor-raw-value-44558"
+  },
+  "44586": {
+    "title": "EB105-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb105-ep14-high-pressure-sensor-raw-value-44586"
+  },
+  "44614": {
+    "title": "EB104-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb104-ep14-high-pressure-sensor-raw-value-44614"
+  },
+  "44642": {
+    "title": "EB103-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb103-ep14-high-pressure-sensor-raw-value-44642"
+  },
+  "44670": {
+    "title": "EB102-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb102-ep14-high-pressure-sensor-raw-value-44670"
+  },
+  "44698": {
+    "title": "EB101-EP14 High Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb101-ep14-high-pressure-sensor-raw-value-44698"
+  },
+  "44823": {
+    "title": "EB108-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb108-ep14-low-pressure-sensor-raw-value-44823"
+  },
+  "44829": {
+    "title": "EB107-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb107-ep14-low-pressure-sensor-raw-value-44829"
+  },
+  "44835": {
+    "title": "EB106-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb106-ep14-low-pressure-sensor-raw-value-44835"
+  },
+  "44841": {
+    "title": "EB105-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb105-ep14-low-pressure-sensor-raw-value-44841"
+  },
+  "44847": {
+    "title": "EB104-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb104-ep14-low-pressure-sensor-raw-value-44847"
+  },
+  "44853": {
+    "title": "EB103-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb103-ep14-low-pressure-sensor-raw-value-44853"
+  },
+  "44859": {
+    "title": "EB102-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb102-ep14-low-pressure-sensor-raw-value-44859"
+  },
+  "44865": {
+    "title": "EB101-EP14 Low Pressure Sensor Raw Value",
+    "size": "s16",
+    "factor": 1,
+    "name": "eb101-ep14-low-pressure-sensor-raw-value-44865"
+  },
+  "45334": {
+    "title": "Non-module specific alarm",
+    "info": "Alarm number for the most severe, non-module specific, current alarm",
+    "size": "s16",
+    "factor": 1,
+    "name": "non-module-specific-alarm-45334"
+  },
+  "47260": {
+    "title": "Selected Fan speed",
+    "size": "u8",
+    "factor": 1,
+    "name": "selected-fan-speed-47260",
+    "write": true
+  },
+  "47390": {
+    "title": "Alarm Aid Mode",
+    "info": "Activates aid mode when an alarm is active",
+    "size": "u8",
+    "factor": 1,
+    "name": "alarm-aid-mode-47390",
+    "write": true
+  },
+  "47407": {
+    "title": "Soft input AUX5",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux5-47407",
+    "write": true
+  },
+  "47408": {
+    "title": "Soft input AUX4",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux4-47408",
+    "write": true
+  },
+  "47409": {
+    "title": "Soft input AUX3",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux3-47409",
+    "write": true
+  },
+  "47410": {
+    "title": "Soft input AUX2",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux2-47410",
+    "write": true
+  },
+  "47411": {
+    "title": "Soft input AUX1",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux1-47411",
+    "write": true
+  },
+  "47412": {
+    "title": "Soft output AA3-X7",
+    "info": "Choice of funtion of AUX output AA3-X7.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 18.0,
+    "default": 0.0,
+    "name": "soft-output-aa3-x7-47412",
+    "write": true
+  },
+  "47443": {
+    "title": "Step Config",
+    "size": "u8",
+    "factor": 1,
+    "min": 21.0,
+    "max": 22.0,
+    "default": 21.0,
+    "name": "step-config-47443",
+    "write": true
+  },
+  "47570": {
+    "title": "Operational mode",
+    "info": "The operational mode of the heat pump",
+    "size": "u8",
+    "factor": 1,
+    "name": "operational-mode-47570",
+    "write": true
+  },
+  "47635": {
+    "title": "Scheduled HW Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-hw-active-47635",
+    "write": true
+  },
+  "47636": {
+    "title": "Scheduled HW System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-hw-system-47636",
+    "write": true
+  },
+  "47653": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47653",
+    "write": true
+  },
+  "47654": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47654",
+    "write": true
+  },
+  "47655": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47655",
+    "write": true
+  },
+  "47656": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47656",
+    "write": true
+  },
+  "47657": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47657",
+    "write": true
+  },
+  "47658": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47658",
+    "write": true
+  },
+  "47659": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47659",
+    "write": true
+  },
+  "47660": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-hw-setting-47660",
+    "write": true
+  },
+  "47661": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47661",
+    "write": true
+  },
+  "47662": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47662",
+    "write": true
+  },
+  "47663": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47663",
+    "write": true
+  },
+  "47664": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47664",
+    "write": true
+  },
+  "47665": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47665",
+    "write": true
+  },
+  "47666": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47666",
+    "write": true
+  },
+  "47667": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47667",
+    "write": true
+  },
+  "47668": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47668",
+    "write": true
+  },
+  "47669": {
+    "title": "Scheduled HW Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-hw-active-47669",
+    "write": true
+  },
+  "47670": {
+    "title": "Scheduled HW System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-hw-system-47670",
+    "write": true
+  },
+  "47687": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47687",
+    "write": true
+  },
+  "47688": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47688",
+    "write": true
+  },
+  "47689": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47689",
+    "write": true
+  },
+  "47690": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47690",
+    "write": true
+  },
+  "47691": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47691",
+    "write": true
+  },
+  "47692": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47692",
+    "write": true
+  },
+  "47693": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "scheduled-hw-setting-47693",
+    "write": true
+  },
+  "47694": {
+    "title": "Scheduled HW Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-hw-setting-47694",
+    "write": true
+  },
+  "47695": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47695",
+    "write": true
+  },
+  "47696": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47696",
+    "write": true
+  },
+  "47697": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47697",
+    "write": true
+  },
+  "47698": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47698",
+    "write": true
+  },
+  "47699": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47699",
+    "write": true
+  },
+  "47700": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47700",
+    "write": true
+  },
+  "47701": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47701",
+    "write": true
+  },
+  "47702": {
+    "title": "Scheduled HW Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-hw-setting-47702",
+    "write": true
+  },
+  "47703": {
+    "title": "Scheduled FAN Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-fan-active-47703",
+    "write": true
+  },
+  "47704": {
+    "title": "Scheduled FAN System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-fan-system-47704",
+    "write": true
+  },
+  "47721": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47721",
+    "write": true
+  },
+  "47722": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47722",
+    "write": true
+  },
+  "47723": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47723",
+    "write": true
+  },
+  "47724": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47724",
+    "write": true
+  },
+  "47725": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47725",
+    "write": true
+  },
+  "47726": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47726",
+    "write": true
+  },
+  "47727": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47727",
+    "write": true
+  },
+  "47728": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-fan-setting-47728",
+    "write": true
+  },
+  "47729": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47729",
+    "write": true
+  },
+  "47730": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47730",
+    "write": true
+  },
+  "47731": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47731",
+    "write": true
+  },
+  "47732": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47732",
+    "write": true
+  },
+  "47733": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47733",
+    "write": true
+  },
+  "47734": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47734",
+    "write": true
+  },
+  "47735": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47735",
+    "write": true
+  },
+  "47736": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47736",
+    "write": true
+  },
+  "47737": {
+    "title": "Scheduled FAN Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-fan-active-47737",
+    "write": true
+  },
+  "47738": {
+    "title": "Scheduled FAN System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-fan-system-47738",
+    "write": true
+  },
+  "47755": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47755",
+    "write": true
+  },
+  "47756": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47756",
+    "write": true
+  },
+  "47757": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47757",
+    "write": true
+  },
+  "47758": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47758",
+    "write": true
+  },
+  "47759": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47759",
+    "write": true
+  },
+  "47760": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47760",
+    "write": true
+  },
+  "47761": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 1.0,
+    "name": "scheduled-fan-setting-47761",
+    "write": true
+  },
+  "47762": {
+    "title": "Scheduled FAN Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-fan-setting-47762",
+    "write": true
+  },
+  "47763": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47763",
+    "write": true
+  },
+  "47764": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47764",
+    "write": true
+  },
+  "47765": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47765",
+    "write": true
+  },
+  "47766": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47766",
+    "write": true
+  },
+  "47767": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47767",
+    "write": true
+  },
+  "47768": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47768",
+    "write": true
+  },
+  "47769": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47769",
+    "write": true
+  },
+  "47770": {
+    "title": "Scheduled FAN Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-fan-setting-47770",
+    "write": true
+  },
+  "47771": {
+    "title": "Scheduled HEAT Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-heat-active-47771",
+    "write": true
+  },
+  "47772": {
+    "title": "Scheduled HEAT System",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 8.0,
+    "default": 1.0,
+    "name": "scheduled-heat-system-47772",
+    "write": true
+  },
+  "47789": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47789",
+    "write": true
+  },
+  "47790": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47790",
+    "write": true
+  },
+  "47791": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47791",
+    "write": true
+  },
+  "47792": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47792",
+    "write": true
+  },
+  "47793": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47793",
+    "write": true
+  },
+  "47794": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47794",
+    "write": true
+  },
+  "47795": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47795",
+    "write": true
+  },
+  "47796": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-heat-setting-47796",
+    "write": true
+  },
+  "47797": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47797",
+    "write": true
+  },
+  "47798": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47798",
+    "write": true
+  },
+  "47799": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47799",
+    "write": true
+  },
+  "47800": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47800",
+    "write": true
+  },
+  "47801": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47801",
+    "write": true
+  },
+  "47802": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47802",
+    "write": true
+  },
+  "47803": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47803",
+    "write": true
+  },
+  "47804": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-heat-setting-47804",
+    "write": true
+  },
+  "47805": {
+    "title": "Scheduled HEAT Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-heat-active-47805",
+    "write": true
+  },
+  "47806": {
+    "title": "Scheduled HEAT System",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 8.0,
+    "default": 1.0,
+    "name": "scheduled-heat-system-47806",
+    "write": true
+  },
+  "47823": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47823",
+    "write": true
+  },
+  "47824": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47824",
+    "write": true
+  },
+  "47825": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47825",
+    "write": true
+  },
+  "47826": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47826",
+    "write": true
+  },
+  "47827": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47827",
+    "write": true
+  },
+  "47828": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47828",
+    "write": true
+  },
+  "47829": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47829",
+    "write": true
+  },
+  "47830": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-heat-setting-47830",
+    "write": true
+  },
+  "47831": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47831",
+    "write": true
+  },
+  "47832": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47832",
+    "write": true
+  },
+  "47833": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47833",
+    "write": true
+  },
+  "47834": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47834",
+    "write": true
+  },
+  "47835": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47835",
+    "write": true
+  },
+  "47836": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47836",
+    "write": true
+  },
+  "47837": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47837",
+    "write": true
+  },
+  "47838": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-heat-setting-47838",
+    "write": true
+  },
+  "47839": {
+    "title": "Scheduled HEAT Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-heat-active-47839",
+    "write": true
+  },
+  "47840": {
+    "title": "Scheduled HEAT System",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 8.0,
+    "default": 1.0,
+    "name": "scheduled-heat-system-47840",
+    "write": true
+  },
+  "47857": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47857",
+    "write": true
+  },
+  "47858": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47858",
+    "write": true
+  },
+  "47859": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47859",
+    "write": true
+  },
+  "47860": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47860",
+    "write": true
+  },
+  "47861": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47861",
+    "write": true
+  },
+  "47862": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47862",
+    "write": true
+  },
+  "47863": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "scheduled-heat-setting-47863",
+    "write": true
+  },
+  "47864": {
+    "title": "Scheduled HEAT Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-heat-setting-47864",
+    "write": true
+  },
+  "47865": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47865",
+    "write": true
+  },
+  "47866": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47866",
+    "write": true
+  },
+  "47867": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47867",
+    "write": true
+  },
+  "47868": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47868",
+    "write": true
+  },
+  "47869": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47869",
+    "write": true
+  },
+  "47870": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47870",
+    "write": true
+  },
+  "47871": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "scheduled-heat-setting-47871",
+    "write": true
+  },
+  "47872": {
+    "title": "Scheduled HEAT Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-heat-setting-47872",
+    "write": true
+  },
+  "47873": {
+    "title": "Scheduled COOLING Active",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-cooling-active-47873",
+    "write": true
+  },
+  "47874": {
+    "title": "Scheduled COOLING System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-cooling-system-47874",
+    "write": true
+  },
+  "47891": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47891",
+    "write": true
+  },
+  "47892": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47892",
+    "write": true
+  },
+  "47893": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47893",
+    "write": true
+  },
+  "47894": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47894",
+    "write": true
+  },
+  "47895": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47895",
+    "write": true
+  },
+  "47896": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47896",
+    "write": true
+  },
+  "47897": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47897",
+    "write": true
+  },
+  "47898": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47898",
+    "write": true
+  },
+  "47899": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47899",
+    "write": true
+  },
+  "47900": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47900",
+    "write": true
+  },
+  "47901": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47901",
+    "write": true
+  },
+  "47902": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47902",
+    "write": true
+  },
+  "47903": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47903",
+    "write": true
+  },
+  "47904": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47904",
+    "write": true
+  },
+  "47905": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47905",
+    "write": true
+  },
+  "47906": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47906",
+    "write": true
+  },
+  "47907": {
+    "title": "Scheduled COOLING Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-active-47907",
+    "write": true
+  },
+  "47908": {
+    "title": "Scheduled COOLING System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-cooling-system-47908",
+    "write": true
+  },
+  "47925": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47925",
+    "write": true
+  },
+  "47926": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47926",
+    "write": true
+  },
+  "47927": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47927",
+    "write": true
+  },
+  "47928": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47928",
+    "write": true
+  },
+  "47929": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47929",
+    "write": true
+  },
+  "47930": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47930",
+    "write": true
+  },
+  "47931": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47931",
+    "write": true
+  },
+  "47932": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47932",
+    "write": true
+  },
+  "47933": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47933",
+    "write": true
+  },
+  "47934": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47934",
+    "write": true
+  },
+  "47935": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47935",
+    "write": true
+  },
+  "47936": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47936",
+    "write": true
+  },
+  "47937": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47937",
+    "write": true
+  },
+  "47938": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47938",
+    "write": true
+  },
+  "47939": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47939",
+    "write": true
+  },
+  "47940": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47940",
+    "write": true
+  },
+  "47941": {
+    "title": "Scheduled COOLING Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-active-47941",
+    "write": true
+  },
+  "47942": {
+    "title": "Scheduled COOLING System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-cooling-system-47942",
+    "write": true
+  },
+  "47959": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47959",
+    "write": true
+  },
+  "47960": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47960",
+    "write": true
+  },
+  "47961": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47961",
+    "write": true
+  },
+  "47962": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47962",
+    "write": true
+  },
+  "47963": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47963",
+    "write": true
+  },
+  "47964": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47964",
+    "write": true
+  },
+  "47965": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-cooling-setting-47965",
+    "write": true
+  },
+  "47966": {
+    "title": "Scheduled COOLING Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-cooling-setting-47966",
+    "write": true
+  },
+  "47967": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47967",
+    "write": true
+  },
+  "47968": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47968",
+    "write": true
+  },
+  "47969": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47969",
+    "write": true
+  },
+  "47970": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47970",
+    "write": true
+  },
+  "47971": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47971",
+    "write": true
+  },
+  "47972": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47972",
+    "write": true
+  },
+  "47973": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47973",
+    "write": true
+  },
+  "47974": {
+    "title": "Scheduled COOLING Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-cooling-setting-47974",
+    "write": true
+  },
+  "47975": {
+    "title": "Scheduled BLOCK Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-block-active-47975",
+    "write": true
+  },
+  "47976": {
+    "title": "Scheduled BLOCK System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-block-system-47976",
+    "write": true
+  },
+  "47993": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47993",
+    "write": true
+  },
+  "47994": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47994",
+    "write": true
+  },
+  "47995": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47995",
+    "write": true
+  },
+  "47996": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47996",
+    "write": true
+  },
+  "47997": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47997",
+    "write": true
+  },
+  "47998": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47998",
+    "write": true
+  },
+  "47999": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-47999",
+    "write": true
+  },
+  "48000": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-block-setting-48000",
+    "write": true
+  },
+  "48001": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48001",
+    "write": true
+  },
+  "48002": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48002",
+    "write": true
+  },
+  "48003": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48003",
+    "write": true
+  },
+  "48004": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48004",
+    "write": true
+  },
+  "48005": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48005",
+    "write": true
+  },
+  "48006": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48006",
+    "write": true
+  },
+  "48007": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48007",
+    "write": true
+  },
+  "48008": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48008",
+    "write": true
+  },
+  "48009": {
+    "title": "Scheduled BLOCK Active",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "scheduled-block-active-48009",
+    "write": true
+  },
+  "48010": {
+    "title": "Scheduled BLOCK System",
+    "size": "u8",
+    "factor": 1,
+    "name": "scheduled-block-system-48010",
+    "write": true
+  },
+  "48027": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48027",
+    "write": true
+  },
+  "48028": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48028",
+    "write": true
+  },
+  "48029": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48029",
+    "write": true
+  },
+  "48030": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48030",
+    "write": true
+  },
+  "48031": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48031",
+    "write": true
+  },
+  "48032": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48032",
+    "write": true
+  },
+  "48033": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 3.0,
+    "default": 2.0,
+    "name": "scheduled-block-setting-48033",
+    "write": true
+  },
+  "48034": {
+    "title": "Scheduled BLOCK Setting",
+    "size": "s8",
+    "factor": 1,
+    "name": "scheduled-block-setting-48034",
+    "write": true
+  },
+  "48035": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48035",
+    "write": true
+  },
+  "48036": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48036",
+    "write": true
+  },
+  "48037": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48037",
+    "write": true
+  },
+  "48038": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48038",
+    "write": true
+  },
+  "48039": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48039",
+    "write": true
+  },
+  "48040": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48040",
+    "write": true
+  },
+  "48041": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48041",
+    "write": true
+  },
+  "48042": {
+    "title": "Scheduled BLOCK Setting",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "name": "scheduled-block-setting-48042",
+    "write": true
+  },
+  "48046": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": -20.0,
+    "max": 20.0,
+    "default": 0.0,
+    "name": "holiday-48046",
+    "write": true
+  },
+  "48047": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": -1.0,
+    "max": 2.0,
+    "default": 0.0,
+    "name": "holiday-48047",
+    "write": true
+  },
+  "48048": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 4.0,
+    "default": 0.0,
+    "name": "holiday-48048",
+    "write": true
+  },
+  "48049": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "holiday-48049",
+    "write": true
+  },
+  "48050": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "holiday-48050",
+    "write": true
+  },
+  "48051": {
+    "title": "Holiday",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "holiday-48051",
+    "write": true
+  },
+  "48052": {
+    "title": "Holiday",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "holiday-48052",
+    "write": true
+  },
+  "48272": {
+    "title": "HP Test Custom Compr Frequency",
+    "info": "Custom comressor speed when heatpump test is active",
+    "unit": "Hz",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 120.0,
+    "default": 35.0,
+    "name": "hp-test-custom-compr-frequency-48272"
+  },
+  "48273": {
+    "title": "HP Test Custom Pump Speed",
+    "info": "Custom vb(gshp)/cp(vvm/smo) pump speed when heatpump test is active|Custom vb(gshp)/cp(vvm/smo) pump speed when heatpump test is active EP15",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 100.0,
+    "default": 45.0,
+    "name": "hp-test-custom-pump-speed-48273"
+  },
+  "48366": {
+    "title": "Soft input AUX6",
+    "info": "Choice of function of AUX inputs",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 41.0,
+    "default": 0.0,
+    "name": "soft-input-aux6-48366",
+    "write": true
+  },
+  "48442": {
+    "title": "Smart Price Adaption Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "smart-price-adaption-activated-48442",
+    "write": true
+  },
+  "48443": {
+    "title": "Smart Price Adaption Heating Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "smart-price-adaption-heating-activated-48443",
+    "write": true
+  },
+  "48444": {
+    "title": "Smart Price Adaption Heating Amplitude",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 10.0,
+    "default": 5.0,
+    "name": "smart-price-adaption-heating-amplitude-48444",
+    "write": true
+  },
+  "48445": {
+    "title": "Smart Price Adaption Hot Water Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "smart-price-adaption-hot-water-activated-48445",
+    "write": true
+  },
+  "48446": {
+    "title": "Smart Price Adaption Pool Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "smart-price-adaption-pool-activated-48446",
+    "write": true
+  },
+  "48447": {
+    "title": "Smart Price Adaption Pool Amplitude",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 10.0,
+    "default": 2.0,
+    "name": "smart-price-adaption-pool-amplitude-48447",
+    "write": true
+  },
+  "48448": {
+    "title": "Smart Price Adaption Cooling Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "smart-price-adaption-cooling-activated-48448",
+    "write": true
+  },
+  "48449": {
+    "title": "Smart Price Adaption Cooling Amplitude",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 10.0,
+    "default": 3.0,
+    "name": "smart-price-adaption-cooling-amplitude-48449",
+    "write": true
+  },
+  "48450": {
+    "title": "Smart Price Adaption Area",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 254.0,
+    "default": 23.0,
+    "name": "smart-price-adaption-area-48450",
+    "write": true
+  },
+  "48563": {
+    "title": "HP Test Custom Brine Pump Speed",
+    "info": "Custom brine pump speed when heatpump test is active|Custom brine pump speed when heatpump test is active EP15",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 100.0,
+    "default": 45.0,
+    "name": "hp-test-custom-brine-pump-speed-48563"
+  },
+  "48566": {
+    "title": "Smart Price Adaption Hot Water Amplitude",
+    "size": "s8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 4.0,
+    "default": 2.0,
+    "name": "smart-price-adaption-hot-water-amplitude-48566",
+    "write": true
+  },
+  "48978": {
+    "title": "Holiday",
+    "size": "u8",
+    "factor": 1,
+    "name": "holiday-48978",
+    "write": true
+  },
+  "49010": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 1.0,
+    "name": "tariff-settings-electic-price-49010",
+    "write": true
+  },
+  "49011": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 31.0,
+    "name": "tariff-settings-electic-price-49011",
+    "write": true
+  },
+  "49012": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 1.0,
+    "name": "tariff-settings-electic-price-49012",
+    "write": true
+  },
+  "49013": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 12.0,
+    "name": "tariff-settings-electic-price-49013",
+    "write": true
+  },
+  "49014": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49014",
+    "write": true
+  },
+  "49015": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49015",
+    "write": true
+  },
+  "49016": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49016",
+    "write": true
+  },
+  "49017": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49017",
+    "write": true
+  },
+  "49018": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49018",
+    "write": true
+  },
+  "49019": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49019",
+    "write": true
+  },
+  "49020": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49020",
+    "write": true
+  },
+  "49021": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49021",
+    "write": true
+  },
+  "49022": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49022",
+    "write": true
+  },
+  "49023": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49023",
+    "write": true
+  },
+  "49024": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49024",
+    "write": true
+  },
+  "49025": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49025",
+    "write": true
+  },
+  "49026": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49026",
+    "write": true
+  },
+  "49027": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49027",
+    "write": true
+  },
+  "49028": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49028",
+    "write": true
+  },
+  "49029": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49029",
+    "write": true
+  },
+  "49030": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49030",
+    "write": true
+  },
+  "49031": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49031",
+    "write": true
+  },
+  "49032": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49032",
+    "write": true
+  },
+  "49033": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49033",
+    "write": true
+  },
+  "49034": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49034",
+    "write": true
+  },
+  "49035": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49035",
+    "write": true
+  },
+  "49036": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49036",
+    "write": true
+  },
+  "49037": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49037",
+    "write": true
+  },
+  "49038": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49038",
+    "write": true
+  },
+  "49039": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49039",
+    "write": true
+  },
+  "49040": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49040",
+    "write": true
+  },
+  "49041": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49041",
+    "write": true
+  },
+  "49042": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49042",
+    "write": true
+  },
+  "49043": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49043",
+    "write": true
+  },
+  "49044": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49044",
+    "write": true
+  },
+  "49045": {
+    "title": "Tariff settings, electic price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-electic-price-49045",
+    "write": true
+  },
+  "49046": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 1.0,
+    "name": "tariff-settings-fixed-price-49046",
+    "write": true
+  },
+  "49047": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 31.0,
+    "name": "tariff-settings-fixed-price-49047",
+    "write": true
+  },
+  "49048": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 1.0,
+    "name": "tariff-settings-fixed-price-49048",
+    "write": true
+  },
+  "49049": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 12.0,
+    "name": "tariff-settings-fixed-price-49049",
+    "write": true
+  },
+  "49050": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49050",
+    "write": true
+  },
+  "49051": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49051",
+    "write": true
+  },
+  "49052": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49052",
+    "write": true
+  },
+  "49053": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49053",
+    "write": true
+  },
+  "49054": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49054",
+    "write": true
+  },
+  "49055": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49055",
+    "write": true
+  },
+  "49056": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49056",
+    "write": true
+  },
+  "49057": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49057",
+    "write": true
+  },
+  "49058": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49058",
+    "write": true
+  },
+  "49059": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49059",
+    "write": true
+  },
+  "49060": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49060",
+    "write": true
+  },
+  "49061": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49061",
+    "write": true
+  },
+  "49062": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49062",
+    "write": true
+  },
+  "49063": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49063",
+    "write": true
+  },
+  "49064": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49064",
+    "write": true
+  },
+  "49065": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49065",
+    "write": true
+  },
+  "49066": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49066",
+    "write": true
+  },
+  "49067": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49067",
+    "write": true
+  },
+  "49068": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49068",
+    "write": true
+  },
+  "49069": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49069",
+    "write": true
+  },
+  "49070": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49070",
+    "write": true
+  },
+  "49071": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49071",
+    "write": true
+  },
+  "49072": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49072",
+    "write": true
+  },
+  "49073": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49073",
+    "write": true
+  },
+  "49074": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49074",
+    "write": true
+  },
+  "49075": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49075",
+    "write": true
+  },
+  "49076": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49076",
+    "write": true
+  },
+  "49077": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49077",
+    "write": true
+  },
+  "49078": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49078",
+    "write": true
+  },
+  "49079": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49079",
+    "write": true
+  },
+  "49080": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49080",
+    "write": true
+  },
+  "49081": {
+    "title": "Tariff settings, fixed price ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-fixed-price-49081",
+    "write": true
+  },
+  "49082": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 1.0,
+    "name": "tariff-settings-opt10-addition-49082",
+    "write": true
+  },
+  "49083": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 31.0,
+    "name": "tariff-settings-opt10-addition-49083",
+    "write": true
+  },
+  "49084": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 1.0,
+    "name": "tariff-settings-opt10-addition-49084",
+    "write": true
+  },
+  "49085": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 12.0,
+    "name": "tariff-settings-opt10-addition-49085",
+    "write": true
+  },
+  "49086": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49086",
+    "write": true
+  },
+  "49087": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49087",
+    "write": true
+  },
+  "49088": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49088",
+    "write": true
+  },
+  "49089": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49089",
+    "write": true
+  },
+  "49090": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49090",
+    "write": true
+  },
+  "49091": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49091",
+    "write": true
+  },
+  "49092": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49092",
+    "write": true
+  },
+  "49093": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49093",
+    "write": true
+  },
+  "49094": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49094",
+    "write": true
+  },
+  "49095": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49095",
+    "write": true
+  },
+  "49096": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49096",
+    "write": true
+  },
+  "49097": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49097",
+    "write": true
+  },
+  "49098": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49098",
+    "write": true
+  },
+  "49099": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49099",
+    "write": true
+  },
+  "49100": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49100",
+    "write": true
+  },
+  "49101": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49101",
+    "write": true
+  },
+  "49102": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49102",
+    "write": true
+  },
+  "49103": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49103",
+    "write": true
+  },
+  "49104": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49104",
+    "write": true
+  },
+  "49105": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49105",
+    "write": true
+  },
+  "49106": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49106",
+    "write": true
+  },
+  "49107": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49107",
+    "write": true
+  },
+  "49108": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49108",
+    "write": true
+  },
+  "49109": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49109",
+    "write": true
+  },
+  "49110": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49110",
+    "write": true
+  },
+  "49111": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49111",
+    "write": true
+  },
+  "49112": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49112",
+    "write": true
+  },
+  "49113": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49113",
+    "write": true
+  },
+  "49114": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49114",
+    "write": true
+  },
+  "49115": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49115",
+    "write": true
+  },
+  "49116": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49116",
+    "write": true
+  },
+  "49117": {
+    "title": "Tariff settings, OPT10 addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-opt10-addition-49117",
+    "write": true
+  },
+  "49118": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 1.0,
+    "name": "tariff-settings-external-shunt-addition-49118",
+    "write": true
+  },
+  "49119": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 31.0,
+    "name": "tariff-settings-external-shunt-addition-49119",
+    "write": true
+  },
+  "49120": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 1.0,
+    "name": "tariff-settings-external-shunt-addition-49120",
+    "write": true
+  },
+  "49121": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 12.0,
+    "name": "tariff-settings-external-shunt-addition-49121",
+    "write": true
+  },
+  "49122": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49122",
+    "write": true
+  },
+  "49123": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49123",
+    "write": true
+  },
+  "49124": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49124",
+    "write": true
+  },
+  "49125": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49125",
+    "write": true
+  },
+  "49126": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49126",
+    "write": true
+  },
+  "49127": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49127",
+    "write": true
+  },
+  "49128": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49128",
+    "write": true
+  },
+  "49129": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49129",
+    "write": true
+  },
+  "49130": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49130",
+    "write": true
+  },
+  "49131": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49131",
+    "write": true
+  },
+  "49132": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49132",
+    "write": true
+  },
+  "49133": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49133",
+    "write": true
+  },
+  "49134": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49134",
+    "write": true
+  },
+  "49135": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49135",
+    "write": true
+  },
+  "49136": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49136",
+    "write": true
+  },
+  "49137": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49137",
+    "write": true
+  },
+  "49138": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49138",
+    "write": true
+  },
+  "49139": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49139",
+    "write": true
+  },
+  "49140": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49140",
+    "write": true
+  },
+  "49141": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49141",
+    "write": true
+  },
+  "49142": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49142",
+    "write": true
+  },
+  "49143": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49143",
+    "write": true
+  },
+  "49144": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49144",
+    "write": true
+  },
+  "49145": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49145",
+    "write": true
+  },
+  "49146": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49146",
+    "write": true
+  },
+  "49147": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49147",
+    "write": true
+  },
+  "49148": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49148",
+    "write": true
+  },
+  "49149": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49149",
+    "write": true
+  },
+  "49150": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49150",
+    "write": true
+  },
+  "49151": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49151",
+    "write": true
+  },
+  "49152": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49152",
+    "write": true
+  },
+  "49153": {
+    "title": "Tariff settings, external shunt addition ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-external-shunt-addition-49153",
+    "write": true
+  },
+  "49154": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 1.0,
+    "name": "tariff-settings-ext-step-add-49154",
+    "write": true
+  },
+  "49155": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 31.0,
+    "default": 31.0,
+    "name": "tariff-settings-ext-step-add-49155",
+    "write": true
+  },
+  "49156": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 1.0,
+    "name": "tariff-settings-ext-step-add-49156",
+    "write": true
+  },
+  "49157": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 1.0,
+    "max": 12.0,
+    "default": 12.0,
+    "name": "tariff-settings-ext-step-add-49157",
+    "write": true
+  },
+  "49158": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49158",
+    "write": true
+  },
+  "49159": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49159",
+    "write": true
+  },
+  "49160": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49160",
+    "write": true
+  },
+  "49161": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49161",
+    "write": true
+  },
+  "49162": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49162",
+    "write": true
+  },
+  "49163": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49163",
+    "write": true
+  },
+  "49164": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49164",
+    "write": true
+  },
+  "49165": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49165",
+    "write": true
+  },
+  "49166": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49166",
+    "write": true
+  },
+  "49167": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49167",
+    "write": true
+  },
+  "49168": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49168",
+    "write": true
+  },
+  "49169": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49169",
+    "write": true
+  },
+  "49170": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49170",
+    "write": true
+  },
+  "49171": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49171",
+    "write": true
+  },
+  "49172": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49172",
+    "write": true
+  },
+  "49173": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49173",
+    "write": true
+  },
+  "49174": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49174",
+    "write": true
+  },
+  "49175": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49175",
+    "write": true
+  },
+  "49176": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49176",
+    "write": true
+  },
+  "49177": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49177",
+    "write": true
+  },
+  "49178": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49178",
+    "write": true
+  },
+  "49179": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49179",
+    "write": true
+  },
+  "49180": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49180",
+    "write": true
+  },
+  "49181": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49181",
+    "write": true
+  },
+  "49182": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49182",
+    "write": true
+  },
+  "49183": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49183",
+    "write": true
+  },
+  "49184": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49184",
+    "write": true
+  },
+  "49185": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49185",
+    "write": true
+  },
+  "49186": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49186",
+    "write": true
+  },
+  "49187": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49187",
+    "write": true
+  },
+  "49188": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49188",
+    "write": true
+  },
+  "49189": {
+    "title": "Tariff settings, ext step add ",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 23.0,
+    "default": 0.0,
+    "name": "tariff-settings-ext-step-add-49189",
+    "write": true
+  },
+  "49204": {
+    "title": "Weather data activation",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "weather-data-activation-49204",
+    "write": true
+  },
+  "49205": {
+    "title": "Number of hours to check derivata",
+    "unit": "h",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 20.0,
+    "default": 3.0,
+    "name": "number-of-hours-to-check-derivata-49205",
+    "write": true
+  },
+  "49206": {
+    "title": "Max weather data negative change",
+    "info": "If reduced airflow should start defrost",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 20.0,
+    "default": 1.0,
+    "name": "max-weather-data-negative-change-49206",
+    "write": true
+  },
+  "49207": {
+    "title": "Max weather data positive change",
+    "info": "If reduced airflow should start defrost",
+    "size": "s8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 20.0,
+    "default": 2.0,
+    "name": "max-weather-data-positive-change-49207",
+    "write": true
+  },
+  "49231": {
+    "title": "Fuse",
+    "info": "Size of the fuse that the HP is connected to, ",
+    "unit": "A",
+    "size": "u8",
+    "factor": 1,
+    "min": 0.0,
+    "max": 200.0,
+    "default": 16.0,
+    "name": "fuse-49231",
+    "write": true
+  },
+  "49253": {
+    "title": "VBFe, DM reg h",
+    "size": "u8",
+    "factor": 1,
+    "name": "vbfe-dm-reg-h-49253"
+  },
+  "49254": {
+    "title": "VBFe, DM reg Ti",
+    "size": "u16",
+    "factor": 1,
+    "name": "vbfe-dm-reg-ti-49254"
+  },
+  "49255": {
+    "title": "VBFe, DM reg I",
+    "size": "s16",
+    "factor": 1,
+    "name": "vbfe-dm-reg-i-49255"
+  },
+  "49256": {
+    "title": "VBFe, DM reg K",
+    "size": "u16",
+    "factor": 1,
+    "name": "vbfe-dm-reg-k-49256"
+  },
+  "49257": {
+    "title": "VBFe, DM offset",
+    "size": "s16",
+    "factor": 1,
+    "name": "vbfe-dm-offset-49257"
   }
 }
