@@ -250,6 +250,7 @@
     "files": [
       "f370_f372_f470.json",
       "f730_f750.json",
+      "smo40.json",
       "vvm225_vvm310_vvm320_vvm325_vvm500.json"
     ],
     "data": {
