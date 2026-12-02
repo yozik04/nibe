@@ -275,26 +275,6 @@
     }
   },
   {
-    "description": "SMO 40 vacation status (s8_vacationStatus in the ModbusManager database, not in its CSV export)",
-    "files": ["smo40.json"],
-    "data": {
-      "43396": {
-        "title": "Vacation status",
-        "info": "Indicates and sets vacation mode on/off",
-        "size": "s8",
-        "factor": 1,
-        "min": 0,
-        "max": 1,
-        "name": "vacation-status-43396",
-        "write": true,
-        "mappings": {
-          "0": "Off",
-          "1": "On"
-        }
-      }
-    }
-  },
-  {
     "files": ["f730_f750.json", "smo20.json"],
     "data": {
       "48852": {

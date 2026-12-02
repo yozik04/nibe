@@ -12205,19 +12205,5 @@
       "3": "Fan mode 3",
       "4": "Fan mode 4"
     }
-  },
-  "43396": {
-    "title": "Vacation status",
-    "info": "Indicates and sets vacation mode on/off",
-    "size": "s8",
-    "factor": 1,
-    "min": 0,
-    "max": 1,
-    "name": "vacation-status-43396",
-    "write": true,
-    "mappings": {
-      "0": "Off",
-      "1": "On"
-    }
   }
 }
