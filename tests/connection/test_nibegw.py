@@ -6,9 +6,14 @@ from unittest.mock import Mock, call
 
 import pytest
 
-from nibe.coil import CoilData
-from nibe.connection.nibegw import ConnectionStatus, NibeGW
-from nibe.exceptions import NoMappingException, ReadTimeoutException, WriteException
+from nibe.coil import Coil, CoilData
+from nibe.connection.nibegw import ConnectionStatus, NibeGW, xor8
+from nibe.exceptions import (
+    NoMappingException,
+    ReadException,
+    ReadTimeoutException,
+    WriteException,
+)
 from nibe.heatpump import HeatPump, Model, ProductInfo
 
 
@@ -39,6 +44,20 @@ def _enqueue_datagram(nibegw: NibeGW, data: str):
     )
 
 
+def _modbus_response(command: int, data: bytes) -> bytes:
+    escaped = data.replace(b"\x5c", b"\x5c\x5c")
+    body = bytes((0, 0x20, command, len(escaped))) + escaped
+    return b"\x5c" + body + bytes((xor8(body),))
+
+
+def _receive_logset(nibegw: NibeGW, words: list[tuple[int, int]]) -> None:
+    payload = b"".join(
+        address.to_bytes(2, "little") + word.to_bytes(2, "little")
+        for address, word in words
+    )
+    nibegw.datagram_received(_modbus_response(0x68, payload), ("127.0.0.1", 12345))
+
+
 @pytest.mark.parametrize("word_swap", [False, True, None])
 async def test_logset_32bit_word_order_ignores_word_swap(
     transport: Mock, word_swap: bool | None
@@ -60,6 +79,91 @@ async def test_logset_32bit_word_order_ignores_word_swap(
     await asyncio.sleep(0)
 
     received.assert_any_call(CoilData(coil, 40456))
+
+
+@pytest.fixture(name="colliding_coil")
+def fixture_colliding_coil(heatpump: HeatPump, monkeypatch: pytest.MonkeyPatch):
+    coil = Coil(
+        32473,
+        "energy",
+        "Energy",
+        "u32",
+        1000,
+        low_word_sufficient=True,
+        f_series_word_collision=True,
+    )
+    monkeypatch.setitem(heatpump._address_to_coil, str(coil.address), coil)
+    return coil
+
+
+@pytest.mark.parametrize(
+    "high_word_slots",
+    [[(40080, 0)], [(40080, 251)], [(0xFFFF, 0)], []],
+    ids=["high-word", "neighbour-value", "dropped", "missing"],
+)
+async def test_logset_low_word_sufficient(
+    nibegw: NibeGW, heatpump: HeatPump, high_word_slots: list[tuple[int, int]]
+):
+    nibegw._table_processing_mode = "strict"
+    coil = heatpump.get_coil_by_address(40079)
+    other_coil = heatpump.get_coil_by_address(40004)
+    received = Mock()
+    heatpump.subscribe(HeatPump.COIL_UPDATE_EVENT, received)
+
+    _receive_logset(nibegw, [(40004, 123), (coil.address, 123), *high_word_slots])
+
+    assert received.call_args_list == [
+        call(CoilData(other_coil, 12.3)),
+        call(CoilData(coil, 12.3)),
+    ]
+
+
+async def test_logset_adjacent_u32_registers(
+    nibegw: NibeGW, heatpump: HeatPump, monkeypatch: pytest.MonkeyPatch
+):
+    coils = [
+        Coil(address, f"u32-{address}", "U32", "u32") for address in (32473, 32474)
+    ]
+    for coil in coils:
+        monkeypatch.setitem(heatpump._address_to_coil, str(coil.address), coil)
+    received = Mock()
+    heatpump.subscribe(HeatPump.COIL_UPDATE_EVENT, received)
+
+    _receive_logset(nibegw, [(32473, 1), (32474, 1), (32474, 2), (32475, 2)])
+
+    assert received.call_args_list == [
+        call(CoilData(coils[0], 0x10001)),
+        call(CoilData(coils[1], 0x20002)),
+    ]
+
+
+@pytest.mark.parametrize(("low_word", "expected"), [(0x1234, 4.66), (0xFFFF, None)])
+async def test_read_colliding_coil_low_word(
+    nibegw: NibeGW, colliding_coil: Coil, low_word: int, expected: float | None
+):
+    # The second word is the value of register 32474
+    payload = (
+        colliding_coil.address.to_bytes(2, "little")
+        + low_word.to_bytes(2, "little")
+        + b"\xfb\x00"
+    )
+    _enqueue_datagram(nibegw, _modbus_response(0x6A, payload).hex())
+
+    assert await nibegw.read_coil(colliding_coil, timeout=0.1) == CoilData(
+        colliding_coil, expected
+    )
+
+
+@pytest.mark.parametrize("word_swap", [False, None])
+async def test_read_colliding_coil_requires_word_swap(
+    nibegw: NibeGW, colliding_coil: Coil, word_swap: bool | None
+):
+    nibegw.coil_encoder.word_swap = word_swap
+    payload = colliding_coil.address.to_bytes(2, "little") + b"\x34\x12\xfb\x00"
+    _enqueue_datagram(nibegw, _modbus_response(0x6A, payload).hex())
+
+    with pytest.raises(ReadException, match="word swap"):
+        await nibegw.read_coil(colliding_coil, timeout=0.1)
 
 
 async def test_read_coil_with_incomplete_broadcast(
