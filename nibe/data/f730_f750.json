@@ -6341,5 +6341,2229 @@
       "3": "Fan mode 3",
       "4": "Fan mode 4"
     }
+  },
+  "47635": {
+    "title": "Hot water schedule 2 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-activated-47635",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47637": {
+    "title": "Hot water schedule 2 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-sunday-start-47637",
+    "write": true
+  },
+  "47645": {
+    "title": "Hot water schedule 2 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-sunday-end-47645",
+    "write": true
+  },
+  "47653": {
+    "title": "Hot water schedule 2 - Sunday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-sunday-mode-47653",
+    "write": true
+  },
+  "47638": {
+    "title": "Hot water schedule 2 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-saturday-start-47638",
+    "write": true
+  },
+  "47646": {
+    "title": "Hot water schedule 2 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-saturday-end-47646",
+    "write": true
+  },
+  "47654": {
+    "title": "Hot water schedule 2 - Saturday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-saturday-mode-47654",
+    "write": true
+  },
+  "47639": {
+    "title": "Hot water schedule 2 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-friday-start-47639",
+    "write": true
+  },
+  "47647": {
+    "title": "Hot water schedule 2 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-friday-end-47647",
+    "write": true
+  },
+  "47655": {
+    "title": "Hot water schedule 2 - Friday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-friday-mode-47655",
+    "write": true
+  },
+  "47640": {
+    "title": "Hot water schedule 2 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-thursday-start-47640",
+    "write": true
+  },
+  "47648": {
+    "title": "Hot water schedule 2 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-thursday-end-47648",
+    "write": true
+  },
+  "47656": {
+    "title": "Hot water schedule 2 - Thursday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-thursday-mode-47656",
+    "write": true
+  },
+  "47641": {
+    "title": "Hot water schedule 2 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-wednesday-start-47641",
+    "write": true
+  },
+  "47649": {
+    "title": "Hot water schedule 2 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-wednesday-end-47649",
+    "write": true
+  },
+  "47657": {
+    "title": "Hot water schedule 2 - Wednesday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-wednesday-mode-47657",
+    "write": true
+  },
+  "47642": {
+    "title": "Hot water schedule 2 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-tuesday-start-47642",
+    "write": true
+  },
+  "47650": {
+    "title": "Hot water schedule 2 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-tuesday-end-47650",
+    "write": true
+  },
+  "47658": {
+    "title": "Hot water schedule 2 - Tuesday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-tuesday-mode-47658",
+    "write": true
+  },
+  "47643": {
+    "title": "Hot water schedule 2 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-monday-start-47643",
+    "write": true
+  },
+  "47651": {
+    "title": "Hot water schedule 2 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-2-monday-end-47651",
+    "write": true
+  },
+  "47659": {
+    "title": "Hot water schedule 2 - Monday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-2-monday-mode-47659",
+    "write": true
+  },
+  "47669": {
+    "title": "Hot water schedule 1 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-activated-47669",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47671": {
+    "title": "Hot water schedule 1 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-sunday-start-47671",
+    "write": true
+  },
+  "47679": {
+    "title": "Hot water schedule 1 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-sunday-end-47679",
+    "write": true
+  },
+  "47687": {
+    "title": "Hot water schedule 1 - Sunday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-sunday-mode-47687",
+    "write": true
+  },
+  "47672": {
+    "title": "Hot water schedule 1 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-saturday-start-47672",
+    "write": true
+  },
+  "47680": {
+    "title": "Hot water schedule 1 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-saturday-end-47680",
+    "write": true
+  },
+  "47688": {
+    "title": "Hot water schedule 1 - Saturday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-saturday-mode-47688",
+    "write": true
+  },
+  "47673": {
+    "title": "Hot water schedule 1 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-friday-start-47673",
+    "write": true
+  },
+  "47681": {
+    "title": "Hot water schedule 1 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-friday-end-47681",
+    "write": true
+  },
+  "47689": {
+    "title": "Hot water schedule 1 - Friday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-friday-mode-47689",
+    "write": true
+  },
+  "47674": {
+    "title": "Hot water schedule 1 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-thursday-start-47674",
+    "write": true
+  },
+  "47682": {
+    "title": "Hot water schedule 1 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-thursday-end-47682",
+    "write": true
+  },
+  "47690": {
+    "title": "Hot water schedule 1 - Thursday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-thursday-mode-47690",
+    "write": true
+  },
+  "47675": {
+    "title": "Hot water schedule 1 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-wednesday-start-47675",
+    "write": true
+  },
+  "47683": {
+    "title": "Hot water schedule 1 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-wednesday-end-47683",
+    "write": true
+  },
+  "47691": {
+    "title": "Hot water schedule 1 - Wednesday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-wednesday-mode-47691",
+    "write": true
+  },
+  "47676": {
+    "title": "Hot water schedule 1 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-tuesday-start-47676",
+    "write": true
+  },
+  "47684": {
+    "title": "Hot water schedule 1 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-tuesday-end-47684",
+    "write": true
+  },
+  "47692": {
+    "title": "Hot water schedule 1 - Tuesday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-tuesday-mode-47692",
+    "write": true
+  },
+  "47677": {
+    "title": "Hot water schedule 1 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-monday-start-47677",
+    "write": true
+  },
+  "47685": {
+    "title": "Hot water schedule 1 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "hot-water-schedule-1-monday-end-47685",
+    "write": true
+  },
+  "47693": {
+    "title": "Hot water schedule 1 - Monday mode",
+    "info": "0=Economy 1=Normal",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "hot-water-schedule-1-monday-mode-47693",
+    "write": true
+  },
+  "47703": {
+    "title": "Ventilation schedule 2 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "ventilation-schedule-2-activated-47703",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47705": {
+    "title": "Ventilation schedule 2 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-sunday-start-47705",
+    "write": true
+  },
+  "47713": {
+    "title": "Ventilation schedule 2 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-sunday-end-47713",
+    "write": true
+  },
+  "47721": {
+    "title": "Ventilation schedule 2 - Sunday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-sunday-fan-speed-47721",
+    "write": true
+  },
+  "47706": {
+    "title": "Ventilation schedule 2 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-saturday-start-47706",
+    "write": true
+  },
+  "47714": {
+    "title": "Ventilation schedule 2 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-saturday-end-47714",
+    "write": true
+  },
+  "47722": {
+    "title": "Ventilation schedule 2 - Saturday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-saturday-fan-speed-47722",
+    "write": true
+  },
+  "47707": {
+    "title": "Ventilation schedule 2 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-friday-start-47707",
+    "write": true
+  },
+  "47715": {
+    "title": "Ventilation schedule 2 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-friday-end-47715",
+    "write": true
+  },
+  "47723": {
+    "title": "Ventilation schedule 2 - Friday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-friday-fan-speed-47723",
+    "write": true
+  },
+  "47708": {
+    "title": "Ventilation schedule 2 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-thursday-start-47708",
+    "write": true
+  },
+  "47716": {
+    "title": "Ventilation schedule 2 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-thursday-end-47716",
+    "write": true
+  },
+  "47724": {
+    "title": "Ventilation schedule 2 - Thursday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-thursday-fan-speed-47724",
+    "write": true
+  },
+  "47709": {
+    "title": "Ventilation schedule 2 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-wednesday-start-47709",
+    "write": true
+  },
+  "47717": {
+    "title": "Ventilation schedule 2 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-wednesday-end-47717",
+    "write": true
+  },
+  "47725": {
+    "title": "Ventilation schedule 2 - Wednesday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-wednesday-fan-speed-47725",
+    "write": true
+  },
+  "47710": {
+    "title": "Ventilation schedule 2 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-tuesday-start-47710",
+    "write": true
+  },
+  "47718": {
+    "title": "Ventilation schedule 2 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-tuesday-end-47718",
+    "write": true
+  },
+  "47726": {
+    "title": "Ventilation schedule 2 - Tuesday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-tuesday-fan-speed-47726",
+    "write": true
+  },
+  "47711": {
+    "title": "Ventilation schedule 2 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-monday-start-47711",
+    "write": true
+  },
+  "47719": {
+    "title": "Ventilation schedule 2 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-2-monday-end-47719",
+    "write": true
+  },
+  "47727": {
+    "title": "Ventilation schedule 2 - Monday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-2-monday-fan-speed-47727",
+    "write": true
+  },
+  "47737": {
+    "title": "Ventilation schedule 1 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "ventilation-schedule-1-activated-47737",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47739": {
+    "title": "Ventilation schedule 1 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-sunday-start-47739",
+    "write": true
+  },
+  "47747": {
+    "title": "Ventilation schedule 1 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-sunday-end-47747",
+    "write": true
+  },
+  "47755": {
+    "title": "Ventilation schedule 1 - Sunday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-sunday-fan-speed-47755",
+    "write": true
+  },
+  "47740": {
+    "title": "Ventilation schedule 1 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-saturday-start-47740",
+    "write": true
+  },
+  "47748": {
+    "title": "Ventilation schedule 1 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-saturday-end-47748",
+    "write": true
+  },
+  "47756": {
+    "title": "Ventilation schedule 1 - Saturday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-saturday-fan-speed-47756",
+    "write": true
+  },
+  "47741": {
+    "title": "Ventilation schedule 1 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-friday-start-47741",
+    "write": true
+  },
+  "47749": {
+    "title": "Ventilation schedule 1 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-friday-end-47749",
+    "write": true
+  },
+  "47757": {
+    "title": "Ventilation schedule 1 - Friday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-friday-fan-speed-47757",
+    "write": true
+  },
+  "47742": {
+    "title": "Ventilation schedule 1 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-thursday-start-47742",
+    "write": true
+  },
+  "47750": {
+    "title": "Ventilation schedule 1 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-thursday-end-47750",
+    "write": true
+  },
+  "47758": {
+    "title": "Ventilation schedule 1 - Thursday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-thursday-fan-speed-47758",
+    "write": true
+  },
+  "47743": {
+    "title": "Ventilation schedule 1 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-wednesday-start-47743",
+    "write": true
+  },
+  "47751": {
+    "title": "Ventilation schedule 1 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-wednesday-end-47751",
+    "write": true
+  },
+  "47759": {
+    "title": "Ventilation schedule 1 - Wednesday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-wednesday-fan-speed-47759",
+    "write": true
+  },
+  "47744": {
+    "title": "Ventilation schedule 1 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-tuesday-start-47744",
+    "write": true
+  },
+  "47752": {
+    "title": "Ventilation schedule 1 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-tuesday-end-47752",
+    "write": true
+  },
+  "47760": {
+    "title": "Ventilation schedule 1 - Tuesday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-tuesday-fan-speed-47760",
+    "write": true
+  },
+  "47745": {
+    "title": "Ventilation schedule 1 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-monday-start-47745",
+    "write": true
+  },
+  "47753": {
+    "title": "Ventilation schedule 1 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "ventilation-schedule-1-monday-end-47753",
+    "write": true
+  },
+  "47761": {
+    "title": "Ventilation schedule 1 - Monday fan speed",
+    "info": "Fan speed for the period, e.g. 3 = speed 3",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "ventilation-schedule-1-monday-fan-speed-47761",
+    "write": true
+  },
+  "47771": {
+    "title": "Heating schedule 3 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "heating-schedule-3-activated-47771",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47773": {
+    "title": "Heating schedule 3 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-sunday-start-47773",
+    "write": true
+  },
+  "47781": {
+    "title": "Heating schedule 3 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-sunday-end-47781",
+    "write": true
+  },
+  "47797": {
+    "title": "Heating schedule 3 - Sunday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-sunday-temperature-47797",
+    "write": true
+  },
+  "47774": {
+    "title": "Heating schedule 3 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-saturday-start-47774",
+    "write": true
+  },
+  "47782": {
+    "title": "Heating schedule 3 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-saturday-end-47782",
+    "write": true
+  },
+  "47798": {
+    "title": "Heating schedule 3 - Saturday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-saturday-temperature-47798",
+    "write": true
+  },
+  "47775": {
+    "title": "Heating schedule 3 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-friday-start-47775",
+    "write": true
+  },
+  "47783": {
+    "title": "Heating schedule 3 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-friday-end-47783",
+    "write": true
+  },
+  "47799": {
+    "title": "Heating schedule 3 - Friday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-friday-temperature-47799",
+    "write": true
+  },
+  "47776": {
+    "title": "Heating schedule 3 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-thursday-start-47776",
+    "write": true
+  },
+  "47784": {
+    "title": "Heating schedule 3 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-thursday-end-47784",
+    "write": true
+  },
+  "47800": {
+    "title": "Heating schedule 3 - Thursday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-thursday-temperature-47800",
+    "write": true
+  },
+  "47777": {
+    "title": "Heating schedule 3 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-wednesday-start-47777",
+    "write": true
+  },
+  "47785": {
+    "title": "Heating schedule 3 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-wednesday-end-47785",
+    "write": true
+  },
+  "47801": {
+    "title": "Heating schedule 3 - Wednesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-wednesday-temperature-47801",
+    "write": true
+  },
+  "47778": {
+    "title": "Heating schedule 3 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-tuesday-start-47778",
+    "write": true
+  },
+  "47786": {
+    "title": "Heating schedule 3 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-tuesday-end-47786",
+    "write": true
+  },
+  "47802": {
+    "title": "Heating schedule 3 - Tuesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-tuesday-temperature-47802",
+    "write": true
+  },
+  "47779": {
+    "title": "Heating schedule 3 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-monday-start-47779",
+    "write": true
+  },
+  "47787": {
+    "title": "Heating schedule 3 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-3-monday-end-47787",
+    "write": true
+  },
+  "47803": {
+    "title": "Heating schedule 3 - Monday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-3-monday-temperature-47803",
+    "write": true
+  },
+  "47805": {
+    "title": "Heating schedule 2 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "heating-schedule-2-activated-47805",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47807": {
+    "title": "Heating schedule 2 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-sunday-start-47807",
+    "write": true
+  },
+  "47815": {
+    "title": "Heating schedule 2 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-sunday-end-47815",
+    "write": true
+  },
+  "47831": {
+    "title": "Heating schedule 2 - Sunday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-sunday-temperature-47831",
+    "write": true
+  },
+  "47808": {
+    "title": "Heating schedule 2 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-saturday-start-47808",
+    "write": true
+  },
+  "47816": {
+    "title": "Heating schedule 2 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-saturday-end-47816",
+    "write": true
+  },
+  "47832": {
+    "title": "Heating schedule 2 - Saturday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-saturday-temperature-47832",
+    "write": true
+  },
+  "47809": {
+    "title": "Heating schedule 2 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-friday-start-47809",
+    "write": true
+  },
+  "47817": {
+    "title": "Heating schedule 2 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-friday-end-47817",
+    "write": true
+  },
+  "47833": {
+    "title": "Heating schedule 2 - Friday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-friday-temperature-47833",
+    "write": true
+  },
+  "47810": {
+    "title": "Heating schedule 2 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-thursday-start-47810",
+    "write": true
+  },
+  "47818": {
+    "title": "Heating schedule 2 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-thursday-end-47818",
+    "write": true
+  },
+  "47834": {
+    "title": "Heating schedule 2 - Thursday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-thursday-temperature-47834",
+    "write": true
+  },
+  "47811": {
+    "title": "Heating schedule 2 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-wednesday-start-47811",
+    "write": true
+  },
+  "47819": {
+    "title": "Heating schedule 2 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-wednesday-end-47819",
+    "write": true
+  },
+  "47835": {
+    "title": "Heating schedule 2 - Wednesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-wednesday-temperature-47835",
+    "write": true
+  },
+  "47812": {
+    "title": "Heating schedule 2 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-tuesday-start-47812",
+    "write": true
+  },
+  "47820": {
+    "title": "Heating schedule 2 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-tuesday-end-47820",
+    "write": true
+  },
+  "47836": {
+    "title": "Heating schedule 2 - Tuesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-tuesday-temperature-47836",
+    "write": true
+  },
+  "47813": {
+    "title": "Heating schedule 2 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-monday-start-47813",
+    "write": true
+  },
+  "47821": {
+    "title": "Heating schedule 2 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-2-monday-end-47821",
+    "write": true
+  },
+  "47837": {
+    "title": "Heating schedule 2 - Monday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-2-monday-temperature-47837",
+    "write": true
+  },
+  "47839": {
+    "title": "Heating schedule 1 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "heating-schedule-1-activated-47839",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47841": {
+    "title": "Heating schedule 1 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-sunday-start-47841",
+    "write": true
+  },
+  "47849": {
+    "title": "Heating schedule 1 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-sunday-end-47849",
+    "write": true
+  },
+  "47865": {
+    "title": "Heating schedule 1 - Sunday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-sunday-temperature-47865",
+    "write": true
+  },
+  "47842": {
+    "title": "Heating schedule 1 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-saturday-start-47842",
+    "write": true
+  },
+  "47850": {
+    "title": "Heating schedule 1 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-saturday-end-47850",
+    "write": true
+  },
+  "47866": {
+    "title": "Heating schedule 1 - Saturday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-saturday-temperature-47866",
+    "write": true
+  },
+  "47843": {
+    "title": "Heating schedule 1 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-friday-start-47843",
+    "write": true
+  },
+  "47851": {
+    "title": "Heating schedule 1 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-friday-end-47851",
+    "write": true
+  },
+  "47867": {
+    "title": "Heating schedule 1 - Friday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-friday-temperature-47867",
+    "write": true
+  },
+  "47844": {
+    "title": "Heating schedule 1 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-thursday-start-47844",
+    "write": true
+  },
+  "47852": {
+    "title": "Heating schedule 1 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-thursday-end-47852",
+    "write": true
+  },
+  "47868": {
+    "title": "Heating schedule 1 - Thursday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-thursday-temperature-47868",
+    "write": true
+  },
+  "47845": {
+    "title": "Heating schedule 1 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-wednesday-start-47845",
+    "write": true
+  },
+  "47853": {
+    "title": "Heating schedule 1 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-wednesday-end-47853",
+    "write": true
+  },
+  "47869": {
+    "title": "Heating schedule 1 - Wednesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-wednesday-temperature-47869",
+    "write": true
+  },
+  "47846": {
+    "title": "Heating schedule 1 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-tuesday-start-47846",
+    "write": true
+  },
+  "47854": {
+    "title": "Heating schedule 1 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-tuesday-end-47854",
+    "write": true
+  },
+  "47870": {
+    "title": "Heating schedule 1 - Tuesday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-tuesday-temperature-47870",
+    "write": true
+  },
+  "47847": {
+    "title": "Heating schedule 1 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-monday-start-47847",
+    "write": true
+  },
+  "47855": {
+    "title": "Heating schedule 1 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "heating-schedule-1-monday-end-47855",
+    "write": true
+  },
+  "47871": {
+    "title": "Heating schedule 1 - Monday temperature",
+    "unit": "\u00b0C",
+    "size": "s16",
+    "factor": 10,
+    "default": 200,
+    "name": "heating-schedule-1-monday-temperature-47871",
+    "write": true
+  },
+  "47975": {
+    "title": "Blocking schedule 2 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "blocking-schedule-2-activated-47975",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "47977": {
+    "title": "Blocking schedule 2 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-sunday-start-47977",
+    "write": true
+  },
+  "47985": {
+    "title": "Blocking schedule 2 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-sunday-end-47985",
+    "write": true
+  },
+  "47993": {
+    "title": "Blocking schedule 2 - Sunday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-sunday-blocking-47993",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47978": {
+    "title": "Blocking schedule 2 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-saturday-start-47978",
+    "write": true
+  },
+  "47986": {
+    "title": "Blocking schedule 2 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-saturday-end-47986",
+    "write": true
+  },
+  "47994": {
+    "title": "Blocking schedule 2 - Saturday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-saturday-blocking-47994",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47979": {
+    "title": "Blocking schedule 2 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-friday-start-47979",
+    "write": true
+  },
+  "47987": {
+    "title": "Blocking schedule 2 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-friday-end-47987",
+    "write": true
+  },
+  "47995": {
+    "title": "Blocking schedule 2 - Friday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-friday-blocking-47995",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47980": {
+    "title": "Blocking schedule 2 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-thursday-start-47980",
+    "write": true
+  },
+  "47988": {
+    "title": "Blocking schedule 2 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-thursday-end-47988",
+    "write": true
+  },
+  "47996": {
+    "title": "Blocking schedule 2 - Thursday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-thursday-blocking-47996",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47981": {
+    "title": "Blocking schedule 2 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-wednesday-start-47981",
+    "write": true
+  },
+  "47989": {
+    "title": "Blocking schedule 2 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-wednesday-end-47989",
+    "write": true
+  },
+  "47997": {
+    "title": "Blocking schedule 2 - Wednesday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-wednesday-blocking-47997",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47982": {
+    "title": "Blocking schedule 2 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-tuesday-start-47982",
+    "write": true
+  },
+  "47990": {
+    "title": "Blocking schedule 2 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-tuesday-end-47990",
+    "write": true
+  },
+  "47998": {
+    "title": "Blocking schedule 2 - Tuesday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-tuesday-blocking-47998",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47983": {
+    "title": "Blocking schedule 2 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-monday-start-47983",
+    "write": true
+  },
+  "47991": {
+    "title": "Blocking schedule 2 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-2-monday-end-47991",
+    "write": true
+  },
+  "47999": {
+    "title": "Blocking schedule 2 - Monday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-2-monday-blocking-47999",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48009": {
+    "title": "Blocking schedule 1 - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "blocking-schedule-1-activated-48009",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "48011": {
+    "title": "Blocking schedule 1 - Sunday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-sunday-start-48011",
+    "write": true
+  },
+  "48019": {
+    "title": "Blocking schedule 1 - Sunday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-sunday-end-48019",
+    "write": true
+  },
+  "48027": {
+    "title": "Blocking schedule 1 - Sunday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-sunday-blocking-48027",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48012": {
+    "title": "Blocking schedule 1 - Saturday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-saturday-start-48012",
+    "write": true
+  },
+  "48020": {
+    "title": "Blocking schedule 1 - Saturday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-saturday-end-48020",
+    "write": true
+  },
+  "48028": {
+    "title": "Blocking schedule 1 - Saturday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-saturday-blocking-48028",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48013": {
+    "title": "Blocking schedule 1 - Friday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-friday-start-48013",
+    "write": true
+  },
+  "48021": {
+    "title": "Blocking schedule 1 - Friday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-friday-end-48021",
+    "write": true
+  },
+  "48029": {
+    "title": "Blocking schedule 1 - Friday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-friday-blocking-48029",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48014": {
+    "title": "Blocking schedule 1 - Thursday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-thursday-start-48014",
+    "write": true
+  },
+  "48022": {
+    "title": "Blocking schedule 1 - Thursday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-thursday-end-48022",
+    "write": true
+  },
+  "48030": {
+    "title": "Blocking schedule 1 - Thursday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-thursday-blocking-48030",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48015": {
+    "title": "Blocking schedule 1 - Wednesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-wednesday-start-48015",
+    "write": true
+  },
+  "48023": {
+    "title": "Blocking schedule 1 - Wednesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-wednesday-end-48023",
+    "write": true
+  },
+  "48031": {
+    "title": "Blocking schedule 1 - Wednesday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-wednesday-blocking-48031",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48016": {
+    "title": "Blocking schedule 1 - Tuesday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-tuesday-start-48016",
+    "write": true
+  },
+  "48024": {
+    "title": "Blocking schedule 1 - Tuesday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-tuesday-end-48024",
+    "write": true
+  },
+  "48032": {
+    "title": "Blocking schedule 1 - Tuesday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-tuesday-blocking-48032",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "48017": {
+    "title": "Blocking schedule 1 - Monday start",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-monday-start-48017",
+    "write": true
+  },
+  "48025": {
+    "title": "Blocking schedule 1 - Monday end",
+    "info": "Time of day in 15 minute steps after midnight, e.g. 22 = 05:30. Start and end both 0 = no period this day.",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 95,
+    "name": "blocking-schedule-1-monday-end-48025",
+    "write": true
+  },
+  "48033": {
+    "title": "Blocking schedule 1 - Monday blocking",
+    "info": "Bit mask: 1=Compressor 2=Additional heat 3=Both",
+    "size": "u8",
+    "factor": 1,
+    "min": 1,
+    "max": 3,
+    "default": 2,
+    "name": "blocking-schedule-1-monday-blocking-48033",
+    "write": true,
+    "mappings": {
+      "1": "Compressor",
+      "2": "Additional heat",
+      "3": "Compressor and additional heat"
+    }
+  },
+  "47411": {
+    "title": "AUX1 input function",
+    "info": "0=Not used. Other values select a function and are not mapped here.",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "aux1-input-function-47411",
+    "write": true
+  },
+  "47410": {
+    "title": "AUX2 input function",
+    "info": "0=Not used. Other values select a function and are not mapped here.",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "aux2-input-function-47410",
+    "write": true
+  },
+  "47409": {
+    "title": "AUX3 input function",
+    "info": "0=Not used. Other values select a function and are not mapped here.",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "aux3-input-function-47409",
+    "write": true
+  },
+  "47408": {
+    "title": "AUX4 input function",
+    "info": "0=Not used. Other values select a function and are not mapped here.",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "aux4-input-function-47408",
+    "write": true
+  },
+  "47407": {
+    "title": "AUX5 input function",
+    "info": "0=Not used. Other values select a function and are not mapped here.",
+    "size": "u8",
+    "factor": 1,
+    "default": 0,
+    "name": "aux5-input-function-47407",
+    "write": true
+  },
+  "47414": {
+    "title": "Charge pump manual speed heating",
+    "info": "Used when automatic charge pump speed for heating (48453) is off",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "default": 70,
+    "name": "charge-pump-manual-speed-heating-47414",
+    "write": true
+  },
+  "47441": {
+    "title": "Max installed electrical power (BBR)",
+    "unit": "kW",
+    "size": "u16",
+    "factor": 1000,
+    "name": "max-installed-electrical-power-bbr-47441",
+    "write": true
+  },
+  "45781": {
+    "title": "Silent Mode Max Speed 2",
+    "unit": "Hz",
+    "size": "u8",
+    "factor": 1,
+    "default": 120,
+    "name": "silent-mode-max-speed-2-45781",
+    "write": true
+  },
+  "48364": {
+    "title": "Silent Mode Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "silent-mode-activated-48364",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "48442": {
+    "title": "Smart Price Adaption - Activated",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "smart-price-adaption-activated-48442",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "48443": {
+    "title": "Smart Price Adaption - Affect room temperature",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "smart-price-adaption-affect-room-temperature-48443",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "48444": {
+    "title": "Smart Price Adaption - Room temperature degree",
+    "size": "u8",
+    "factor": 1,
+    "default": 5,
+    "name": "smart-price-adaption-room-temperature-degree-48444",
+    "write": true
+  },
+  "48445": {
+    "title": "Smart Price Adaption - Affect hot water",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 1,
+    "default": 0,
+    "name": "smart-price-adaption-affect-hot-water-48445",
+    "write": true,
+    "mappings": {
+      "0": "Off",
+      "1": "On"
+    }
+  },
+  "48450": {
+    "title": "Smart Price Adaption - Area",
+    "info": "22=SE3 23=SE4. Other values not verified.",
+    "size": "u8",
+    "factor": 1,
+    "default": 23,
+    "name": "smart-price-adaption-area-48450",
+    "write": true
+  },
+  "48566": {
+    "title": "Smart Price Adaption - Hot water degree",
+    "size": "u8",
+    "factor": 1,
+    "default": 2,
+    "name": "smart-price-adaption-hot-water-degree-48566",
+    "write": true
+  },
+  "49874": {
+    "title": "Charge pump min speed heating",
+    "unit": "%",
+    "size": "u8",
+    "factor": 1,
+    "default": 1,
+    "name": "charge-pump-min-speed-heating-49874",
+    "write": true
+  },
+  "49909": {
+    "title": "Periodic hot water increase - Start time",
+    "unit": "h",
+    "size": "u8",
+    "factor": 1,
+    "min": 0,
+    "max": 23,
+    "default": 0,
+    "name": "periodic-hot-water-increase-start-time-49909",
+    "write": true
   }
 }
