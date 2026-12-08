@@ -3170,6 +3170,16 @@
         "name": "aux5-input-function-47407",
         "write": true
       },
+      "47413": {
+        "title": "Charge pump manual speed hot water",
+        "info": "Used when automatic charge pump speed for hot water (48452) is off",
+        "unit": "%",
+        "size": "u8",
+        "factor": 1,
+        "default": 70,
+        "name": "charge-pump-manual-speed-hot-water-47413",
+        "write": true
+      },
       "47414": {
         "title": "Charge pump manual speed heating",
         "info": "Used when automatic charge pump speed for heating (48453) is off",
@@ -3296,6 +3306,72 @@
         "max": 23,
         "default": 0,
         "name": "periodic-hot-water-increase-start-time-49909",
+        "write": true
+      },
+      "49980": {
+        "title": "Holiday - Start year",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u16",
+        "factor": 1,
+        "min": 2010,
+        "max": 2099,
+        "default": 2010,
+        "name": "holiday-start-year-49980",
+        "write": true
+      },
+      "49981": {
+        "title": "Holiday - Start month",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u8",
+        "factor": 1,
+        "min": 1,
+        "max": 12,
+        "default": 1,
+        "name": "holiday-start-month-49981",
+        "write": true
+      },
+      "49982": {
+        "title": "Holiday - Start day",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u8",
+        "factor": 1,
+        "min": 1,
+        "max": 31,
+        "default": 1,
+        "name": "holiday-start-day-49982",
+        "write": true
+      },
+      "49983": {
+        "title": "Holiday - End year",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u16",
+        "factor": 1,
+        "min": 2010,
+        "max": 2099,
+        "default": 2010,
+        "name": "holiday-end-year-49983",
+        "write": true
+      },
+      "49984": {
+        "title": "Holiday - End month",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u8",
+        "factor": 1,
+        "min": 1,
+        "max": 12,
+        "default": 1,
+        "name": "holiday-end-month-49984",
+        "write": true
+      },
+      "49985": {
+        "title": "Holiday - End day",
+        "info": "F750 stores the holiday dates here; 48044/48045 do not answer on firmware 9721R3.",
+        "size": "u8",
+        "factor": 1,
+        "min": 1,
+        "max": 31,
+        "default": 1,
+        "name": "holiday-end-day-49985",
         "write": true
       }
     }
