@@ -54,6 +54,52 @@ def fixture_connection_f_series(heatpump_f_series: HeatPump):
     yield Modbus(heatpump_f_series, "tcp://127.0.0.1", 0)
 
 
+async def test_read_colliding_coil_low_word(
+    connection_f_series: Modbus, modbus_client: AsyncMock
+):
+    coil = Coil(
+        40001,
+        "test",
+        "test",
+        "u32",
+        1000,
+        low_word_sufficient=True,
+        f_series_word_collision=True,
+    )
+    # The second word is the value of register 40002
+    modbus_client.read_holding_registers.return_value = [1440, 251]
+
+    assert await connection_f_series.read_coil(coil) == CoilData(coil, 1.44)
+
+
+async def test_read_colliding_coil_requires_word_swap(
+    connection_f_series: Modbus, modbus_client: AsyncMock
+):
+    coil = Coil(
+        40001,
+        "test",
+        "test",
+        "u32",
+        low_word_sufficient=True,
+        f_series_word_collision=True,
+    )
+    connection_f_series.coil_encoder.word_swap = False
+    modbus_client.read_holding_registers.return_value = [0, 0]
+
+    with pytest.raises(ReadException, match="word swap"):
+        await connection_f_series.read_coil(coil)
+
+
+async def test_read_colliding_coil_without_low_word_sufficient(
+    connection_f_series: Modbus, modbus_client: AsyncMock
+):
+    coil = Coil(40001, "test", "test", "s32", f_series_word_collision=True)
+    modbus_client.read_holding_registers.return_value = [0xFF9C, 0xFF9C]
+
+    with pytest.raises(ReadException, match="low word only"):
+        await connection_f_series.read_coil(coil)
+
+
 async def test_read_reports_value_out_of_range(
     connection: Modbus, modbus_client: AsyncMock
 ):
