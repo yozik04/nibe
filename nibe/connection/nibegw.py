@@ -387,8 +387,10 @@ class NibeGW(asyncio.DatagramProtocol, Connection, EventServer, ConnectionStatus
 
                 result = self._futures["write"].result()
 
-                if not result:
-                    raise WriteDeniedException(f"Heatpump denied writing {coil.name}")
+                if result != "OK":
+                    raise WriteDeniedException(
+                        f"Heatpump denied writing {coil.name}: {result}"
+                    )
                 else:
                     logger.info(f"Write succeeded for {coil.name}")
             except asyncio.TimeoutError:
@@ -742,7 +744,14 @@ AA5Shunt = Struct(
 ModbusDataValue = Struct("coil_address" / Int16ul, "value" / Bytes(2))
 ModbusData = GreedyRange(ModbusDataValue)
 ModbusReadResp = Struct("coil_address" / Int16ul, "value" / Bytes(4))
-ModbusWriteResp = Struct("result" / Flag)
+ModbusWriteResult = Enum(
+    Int8ub,
+    FAILED=0x00,
+    OK=0x01,
+    UNKNOWN_REGISTER=0x02,
+    NOT_WRITABLE=0x03,
+)
+ModbusWriteResp = Struct("result" / ModbusWriteResult)
 ModbusAddressMsg = Struct("address" / Int8ub)
 
 ResponseTypes = {
