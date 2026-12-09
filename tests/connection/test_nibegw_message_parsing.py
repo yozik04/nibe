@@ -226,6 +226,13 @@ class MessageResponseParsingTestCase(unittest.TestCase):
             unknown5=b"\x01\x00",
         )
 
+    def test_parse_rmu_data_high_setpoints(self):
+        data = self._parse_hexlified_raw_message(
+            "5c001962199b002802ffcd0000e2000000000000023900210003000001001b"
+        )
+        assert data.data.setpoint_or_offset_s1 == 30.5
+        assert data.data.setpoint_or_offset_s2 == 25.5
+
     def test_parse_strings(self):
         data = self._parse_hexlified_raw_message("5c0019b10901382776e4726d650057")
         self.assertEqual(data.cmd, "STRING_MSG")
