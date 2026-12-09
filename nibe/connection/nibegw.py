@@ -600,7 +600,7 @@ class FixedPoint(Adapter):
         # have been applied. This may possible depend
         # on the sign of the offset, but that is unknown
         # at the moment.
-        if is_hitting_integer_limit(self._size, value):
+        if self._size and is_hitting_integer_limit(self._size, value):
             return None
 
         return round(value * self._scale, self._ndigits)
@@ -678,25 +678,25 @@ RmuData = Struct(
     "setpoint_or_offset_s1"
     / IfThenElse(
         lambda this: this.flags.use_room_sensor_s1,
-        FixedPoint(Int8ub, 0.1, 50, "u8"),
+        FixedPoint(Int8ub, 0.1, 50, None),
         FixedPoint(Int8sb, 1.0, 0, "s8"),
     ),
     "setpoint_or_offset_s2"
     / IfThenElse(
         lambda this: this.flags.use_room_sensor_s2,
-        FixedPoint(Int8ub, 0.1, 50, "u8"),
+        FixedPoint(Int8ub, 0.1, 50, None),
         FixedPoint(Int8sb, 1.0, 0, "s8"),
     ),
     "setpoint_or_offset_s3"
     / IfThenElse(
         lambda this: this.flags.use_room_sensor_s3,
-        FixedPoint(Int8ub, 0.1, 50, "u8"),
+        FixedPoint(Int8ub, 0.1, 50, None),
         FixedPoint(Int8sb, 1.0, 0, "s8"),
     ),
     "setpoint_or_offset_s4"
     / IfThenElse(
         lambda this: this.flags.use_room_sensor_s4,
-        FixedPoint(Int8ub, 0.1, 50, "u8"),
+        FixedPoint(Int8ub, 0.1, 50, None),
         FixedPoint(Int8sb, 1.0, 0, "s8"),
     ),
     "bt50_room_temp_sX" / FixedPoint(Int16sl, 0.1, -5, "s16"),
