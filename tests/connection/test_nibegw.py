@@ -8,7 +8,11 @@ import pytest
 
 from nibe.coil import CoilData
 from nibe.connection.nibegw import ConnectionStatus, NibeGW
-from nibe.exceptions import NoMappingException, ReadTimeoutException, WriteException
+from nibe.exceptions import (
+    NoMappingException,
+    ReadTimeoutException,
+    WriteDeniedException,
+)
 from nibe.heatpump import HeatPump, Model, ProductInfo
 
 
@@ -186,12 +190,33 @@ async def test_write_coil(nibegw: NibeGW, heatpump: HeatPump, transport: Mock):
     )
 
 
-async def test_write_coil_failed(nibegw: NibeGW, heatpump: HeatPump, transport: Mock):
+async def test_write_coil_unchanged(
+    nibegw: NibeGW, heatpump: HeatPump, transport: Mock
+):
     coil = heatpump.get_coil_by_address(48132)
     coil_data = CoilData(coil, "One time increase")
 
     _enqueue_datagram(nibegw, "5c00206c01004d")
-    with pytest.raises(WriteException):
+    await nibegw.write_coil(coil_data)
+
+    assert 1 == transport.sendto.call_count, "Should only send once, no retry"
+
+
+@pytest.mark.parametrize(
+    "response",
+    [
+        "5c00206c01024f",  # UNKNOWN_REGISTER
+        "5c00206c01034e",  # NOT_WRITABLE
+    ],
+)
+async def test_write_coil_failed(
+    nibegw: NibeGW, heatpump: HeatPump, transport: Mock, response: str
+):
+    coil = heatpump.get_coil_by_address(48132)
+    coil_data = CoilData(coil, "One time increase")
+
+    _enqueue_datagram(nibegw, response)
+    with pytest.raises(WriteDeniedException):
         await nibegw.write_coil(coil_data)
 
     assert 1 == transport.sendto.call_count, "Should only send once, no retry"
