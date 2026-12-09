@@ -111,10 +111,10 @@ class MessageResponseParsingTestCase(unittest.TestCase):
 
         assert data.data.result == "OK"
 
-    def test_failed_write_response(self):
+    def test_unchanged_write_response(self):
         data = self._parse_hexlified_raw_message("5c00206c01004d")
 
-        assert data.data.result == "FAILED"
+        assert data.data.result == "UNCHANGED"
 
     def test_write_response_unknown_register(self):
         data = self._parse_hexlified_raw_message("5c00206c01024f")
