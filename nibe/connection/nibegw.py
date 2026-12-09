@@ -793,6 +793,7 @@ Address = Enum(
 RmuWriteIndex = Enum(
     Int8ub,
     TEMPORARY_LUX=0x02,
+    FAN_MODE=0x03,
     OPERATIONAL_MODE=0x04,
     FUNCTIONS=0x05,
     TEMPERATURE=0x06,
@@ -847,6 +848,7 @@ AccessoryVersionReq = UnionConstruct(None,
 
 RmuWriteReqTypes = {
     "TEMPORARY_LUX": Int8ub,
+    "FAN_MODE": Int8ub,
     "TEMPERATURE": FixedPoint(Int16ul, 0.1, -7.0, size="s16"),
     "FUNCTIONS": FlagsEnum(
         Int8ub,

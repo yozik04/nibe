@@ -515,6 +515,13 @@ class MessageRequestParsingTestCase(unittest.TestCase):
         assert data.data.index == "SETPOINT_S1"
         assert data.data.value == 23.0
 
+    def test_parse_rmu_write_request_fan_mode(self):
+        hex = bytes([192, 96, 2, 3, 2, 163]).hex()
+        data = self._parse_hexlified_raw_message(hex)
+        assert data.cmd == "RMU_WRITE_REQ"
+        assert data.data.index == "FAN_MODE"
+        assert data.data.value == 2
+
     def test_parse_rmu_write_request_setpoints(self):
         for raw, index, value in (
             ([192, 96, 3, 11, 210, 0, 122], "SETPOINT_S2", 21.0),
