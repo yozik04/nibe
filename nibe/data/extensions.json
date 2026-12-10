@@ -708,27 +708,9 @@
     }
   },
   {
-    "description": "Holiday settings - SMO 40 (holiday activation 48043 is already in smo40.csv)",
+    "description": "Holiday settings - SMO 40 (holiday activation 48043 is already in smo40.csv; start/end dates 48044/48045 are not served by SMO 40)",
     "files": ["smo40.json"],
     "data": {
-      "48044": {
-        "title": "Holiday - Start Date",
-        "info": "Days since 1 January 2007",
-        "size": "u16",
-        "factor": 1,
-        "name": "holiday-start-date-48044",
-        "write": true,
-        "type": "date"
-      },
-      "48045": {
-        "title": "Holiday - End Date",
-        "info": "Days since 1 January 2007",
-        "size": "u16",
-        "factor": 1,
-        "name": "holiday-end-date-48045",
-        "write": true,
-        "type": "date"
-      },
       "48047": {
         "title": "Holiday - HW Comfort Mode",
         "info": "-1=Off 0=Economy 1=Normal 2=Luxury",
