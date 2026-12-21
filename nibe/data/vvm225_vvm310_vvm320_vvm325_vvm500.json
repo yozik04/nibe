@@ -3282,7 +3282,7 @@
   },
   "45171": {
     "title": "Alarm Reset",
-    "info": "Reset alarm by setting value 1",
+    "info": "1 resets all alarms. An odd value resets a single alarm: bits 1-4 alarm index, bits 5-7 alarm group. Even values do nothing. The pump only acts when the value changes and never clears it, so write 0 before writing a new reset value.",
     "size": "u8",
     "factor": 1,
     "name": "alarm-reset-45171",
