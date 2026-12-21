@@ -1067,5 +1067,21 @@
         }
       }
     }
+  },
+  {
+    "description": "Add compressor heat meter for cooling for SMO40 (missing in ModbusManager export, verified on a SMO 40)",
+    "files": [
+      "smo40.json"
+    ],
+    "data": {
+      "44302": {
+        "title": "Heat Meter - Cooling Cpr EP14",
+        "info": "Accumulated energy production as calculated by the heat meter",
+        "unit": "kWh",
+        "size": "u32",
+        "factor": 10,
+        "name": "heat-meter-cooling-cpr-ep14-44302"
+      }
+    }
   }
 ]
