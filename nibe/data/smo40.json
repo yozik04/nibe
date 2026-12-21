@@ -12205,5 +12205,13 @@
       "3": "Fan mode 3",
       "4": "Fan mode 4"
     }
+  },
+  "44302": {
+    "title": "Heat Meter - Cooling Cpr EP14",
+    "info": "Accumulated energy production as calculated by the heat meter",
+    "unit": "kWh",
+    "size": "u32",
+    "factor": 10,
+    "name": "heat-meter-cooling-cpr-ep14-44302"
   }
 }
