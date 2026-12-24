@@ -3743,7 +3743,8 @@
     "min": 0.0,
     "max": 2147483647.0,
     "default": 0.0,
-    "name": "compressor-number-of-starts-eb102-ep14-31445"
+    "name": "compressor-number-of-starts-eb102-ep14-31445",
+    "nature": "total_increasing"
   },
   "31447": {
     "title": "Compressor, oper. time, total (EB102-EP14)",
@@ -3857,7 +3858,8 @@
     "min": 0.0,
     "max": 2147483647.0,
     "default": 0.0,
-    "name": "compressor-number-of-starts-eb101-ep14-31490"
+    "name": "compressor-number-of-starts-eb101-ep14-31490",
+    "nature": "total_increasing"
   },
   "31492": {
     "title": "Compressor, oper. time, total (EB101-EP14)",
@@ -4017,7 +4019,8 @@
     "title": "Compressor, number of starts (EB100-EP14)",
     "factor": 1,
     "size": "u32",
-    "name": "compressor-number-of-starts-eb100-ep14-31535"
+    "name": "compressor-number-of-starts-eb100-ep14-31535",
+    "nature": "total_increasing"
   },
   "31537": {
     "title": "Compressor, oper. time, total (EB100-EP14)",
