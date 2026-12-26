@@ -743,6 +743,8 @@ ModbusDataValue = Struct("coil_address" / Int16ul, "value" / Bytes(2))
 ModbusData = GreedyRange(ModbusDataValue)
 ModbusReadResp = Struct("coil_address" / Int16ul, "value" / Bytes(4))
 ModbusWriteResp = Struct("result" / Flag)
+# Modbus slave address setting, sent to MODBUS40 when it reports
+# a version above 7.
 ModbusAddressMsg = Struct("address" / Int8ub)
 
 ResponseTypes = {
@@ -832,15 +834,16 @@ Response = Struct(
 )
 
 AccessoryVersionReq = UnionConstruct(None,
-    # Modbus and RMU seem to disagree on how to interpret this
-    # data, at least from how it looks in the service info screen
-    # on the pump.
+    # Most accessories, MODBUS40 included, answer with the version in
+    # the first two bytes. The pump ignores any byte after that.
     "modbus" / Struct(
         "version" / Int16ul,
         "unknown" / Int8ub,
     ),
+    # RMU replies are lists of (item id, value) entries, so an RMU
+    # answers with item 0xEE followed by the version.
     "rmu" / Struct(
-        "unknown" / Int8ub,
+        "item_id" / Int8ub,
         "version" / Int16ul,
     ),
 )

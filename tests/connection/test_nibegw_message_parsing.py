@@ -501,7 +501,7 @@ class MessageRequestParsingTestCase(unittest.TestCase):
         data = self._parse_hexlified_raw_message(hex)
         assert data.cmd == "ACCESSORY_VERSION_REQ"
         assert data.data.rmu.version == 259
-        assert data.data.rmu.unknown == 238
+        assert data.data.rmu.item_id == 238
 
     def test_parse_rmu_write_request(self):
         hex = bytes([192, 96, 2, 99, 2, 195]).hex()
