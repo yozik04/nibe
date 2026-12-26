@@ -109,12 +109,20 @@ class MessageResponseParsingTestCase(unittest.TestCase):
     def test_succesfull_write_response(self):
         data = self._parse_hexlified_raw_message("5c00206c01014c")
 
-        assert data.data.result
+        assert data.data.result == "OK"
 
-    def test_failed_write_response(self):
+    def test_unchanged_write_response(self):
         data = self._parse_hexlified_raw_message("5c00206c01004d")
 
-        assert not data.data.result
+        assert data.data.result == "UNCHANGED"
+
+    def test_write_response_unknown_register(self):
+        data = self._parse_hexlified_raw_message("5c00206c01024f")
+        assert data.data.result == "UNKNOWN_REGISTER"
+
+    def test_write_response_not_writable(self):
+        data = self._parse_hexlified_raw_message("5c00206c01034e")
+        assert data.data.result == "NOT_WRITABLE"
 
     def test_parse_product_data(self):
         data = self._parse_hexlified_raw_message("5c00206d0b0124e346313135352d3136ec")
