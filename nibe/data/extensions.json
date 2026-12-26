@@ -247,7 +247,10 @@
     }
   },
   {
+    "description": "ERS registers",
     "files": [
+      "f1145_f1245_f1345_f1355.json",
+      "f1155_f1255.json",
       "f370_f372_f470.json",
       "f730_f750.json",
       "smo40.json",
