@@ -1108,7 +1108,8 @@
         "unit": "kWh",
         "size": "u32",
         "factor": 10,
-        "name": "heat-meter-cooling-cpr-ep14-44302"
+        "name": "heat-meter-cooling-cpr-ep14-44302",
+        "nature": "total_increasing"
       }
     }
   }
