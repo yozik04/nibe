@@ -2140,7 +2140,8 @@
     "min": 0.0,
     "max": 2147483647.0,
     "default": 0.0,
-    "name": "compressor-number-of-starts-eb101-ep14-31490"
+    "name": "compressor-number-of-starts-eb101-ep14-31490",
+    "nature": "total_increasing"
   },
   "31492": {
     "title": "Compressor, oper. time, total (EB101-EP14)",

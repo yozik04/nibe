@@ -247,7 +247,10 @@
     }
   },
   {
+    "description": "ERS registers",
     "files": [
+      "f1145_f1245_f1345_f1355.json",
+      "f1155_f1255.json",
       "f370_f372_f470.json",
       "f730_f750.json",
       "smo40.json",
@@ -1065,6 +1068,31 @@
           "0": "Off",
           "1": "On"
         }
+      }
+    }
+  },
+  {
+    "description": "Compressor number of starts - S series",
+    "files": [
+      "s1155_s1255.json",
+      "s1156_s1256.json",
+      "s2125.json",
+      "s320_s325.json",
+      "s330_s332.json",
+      "s735.json",
+      "smos40.json",
+      "vvms320_vvms325.json",
+      "vvms500.json"
+    ],
+    "data": {
+      "31445": {
+        "nature": "total_increasing"
+      },
+      "31490": {
+        "nature": "total_increasing"
+      },
+      "31535": {
+        "nature": "total_increasing"
       }
     }
   },

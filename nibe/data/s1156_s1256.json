@@ -3649,7 +3649,8 @@
     "title": "Compressor, number of starts (EB100-EP14)",
     "factor": 1,
     "size": "u32",
-    "name": "compressor-number-of-starts-eb100-ep14-31535"
+    "name": "compressor-number-of-starts-eb100-ep14-31535",
+    "nature": "total_increasing"
   },
   "31537": {
     "title": "Compressor, oper. time, total (EB100-EP14)",
