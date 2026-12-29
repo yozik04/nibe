@@ -63,7 +63,7 @@ def test_room_adjustment():
     ("model", "systems"),
     [
         (Model.F1155, ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"]),
-        (Model.S1155, ["s1", "s2", "s3"]),
+        (Model.S1155, ["s1", "s2", "s3", "s4"]),
     ],
 )
 def test_coil_groups_exist(model, systems):
