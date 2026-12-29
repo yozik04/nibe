@@ -322,6 +322,30 @@ def test_unsigned_u16_encode(
     assert encoder_word_swap_false.encode(coil_data) == raw_value
 
 
+@pytest.mark.parametrize(
+    "value, raw_value",
+    [
+        (2.3, 230),
+        (4.1, 410),
+        (8.2, 820),
+        (0.57, 57),
+        (7.0, 700),
+    ],
+)
+def test_raw_value_factor_100(value, raw_value):
+    coil = Coil(
+        40103,
+        "max-internal-additional-heat-40103",
+        "Max. internal additional heat",
+        "s16",
+        factor=100,
+        min=0,
+        max=4500,
+        write=True,
+    )
+    assert CoilData(coil, value).raw_value == raw_value
+
+
 # Unsigned 16-bit word swap
 @pytest.mark.parametrize(
     "raw_value, value",
