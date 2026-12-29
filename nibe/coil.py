@@ -227,7 +227,7 @@ class CoilData:
             self.value, (int, float)
         ), f"Provided value '{self.value}' is invalid type (int or float is supported) for {self.coil.name}"
 
-        raw_value = int(self.value * self.coil.factor)
+        raw_value = round(self.value * self.coil.factor)
         assert self.coil.is_raw_value_valid(
             raw_value
         ), f"Value {self.value} is out of range for coil {self.coil.name}"
