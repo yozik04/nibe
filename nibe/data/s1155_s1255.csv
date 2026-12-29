@@ -2067,3 +2067,26 @@ Supply line (AZ2-BT68)	MODBUS_INPUT_REGISTER	2191	10	°C	s16	0	0	0
 id:55100	MODBUS_INPUT_REGISTER	2192	10	°C	s16	0	0	0
 id:55101	MODBUS_INPUT_REGISTER	2193	10	°C	s16	0	0	0
 id:55102	MODBUS_INPUT_REGISTER	2194	10	°C	s16	0	0	0
+Calculated supply climate system 4	MODBUS_INPUT_REGISTER	1014	10	°C	s16	0	0	0
+Calculated cooling supply climate system 3	MODBUS_INPUT_REGISTER	1565	10	°C	s16	0	0	0
+Calculated cooling supply climate system 2	MODBUS_INPUT_REGISTER	1566	10	°C	s16	0	0	0
+Heating curve climate system 4	MODBUS_HOLDING_REGISTER	23	1		s8	0	15	9
+Heating offset climate system 4	MODBUS_HOLDING_REGISTER	27	1		s8	-10	10	0
+Min supply climate system 4	MODBUS_HOLDING_REGISTER	31	10	°C	s16	50	800	200
+Max supply climate system 4	MODBUS_HOLDING_REGISTER	35	10	°C	s16	50	800	600
+External adjustment climate system 4	MODBUS_HOLDING_REGISTER	48	1		s8	-10	10	0
+External adjustment with room sensor climate system 4	MODBUS_HOLDING_REGISTER	52	10	°C	s16	50	300	200
+Climate system 4 shunt amplification	MODBUS_HOLDING_REGISTER	145	10		s8	1	100	10
+Climate system 4 shunt wait time	MODBUS_HOLDING_REGISTER	148	1	s	s16	10	300	30
+Min. supply temp. cooling climate system 3	MODBUS_HOLDING_REGISTER	718	1	°C	s8	-5	30	18
+Min. supply temp. cooling climate system 2	MODBUS_HOLDING_REGISTER	719	1	°C	s8	-5	30	18
+Cooling connected, climate system 4	MODBUS_HOLDING_REGISTER	723	1		u8	0	1	0
+Cooling connected, climate system 3	MODBUS_HOLDING_REGISTER	724	1		u8	0	1	0
+Cooling connected, climate system 2	MODBUS_HOLDING_REGISTER	725	1		u8	0	1	0
+Heating connected, climate system 4	MODBUS_HOLDING_REGISTER	929	1		u8	0	1	1
+Heating connected, climate system 3	MODBUS_HOLDING_REGISTER	930	1		u8	0	1	1
+Heating connected, climate system 2	MODBUS_HOLDING_REGISTER	931	1		u8	0	1	1
+Cooling curve climate system 3	MODBUS_HOLDING_REGISTER	965	1		s8	0	9	0
+Cooling curve climate system 2	MODBUS_HOLDING_REGISTER	966	1		s8	0	9	0
+Cooling offset climate system 3	MODBUS_HOLDING_REGISTER	973	1		s8	-10	10	0
+Cooling offset climate system 2	MODBUS_HOLDING_REGISTER	974	1		s8	-10	10	0
