@@ -12847,6 +12847,233 @@
     "size": "s16",
     "name": "supply-line-az2-bt68-32192"
   },
+  "31015": {
+    "title": "Calculated supply climate system 4",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "name": "calculated-supply-climate-system-4-31015"
+  },
+  "31566": {
+    "title": "Calculated cooling supply climate system 3",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "name": "calculated-cooling-supply-climate-system-3-31566"
+  },
+  "31567": {
+    "title": "Calculated cooling supply climate system 2",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "name": "calculated-cooling-supply-climate-system-2-31567"
+  },
+  "40024": {
+    "title": "Heating curve climate system 4",
+    "factor": 1,
+    "size": "s8",
+    "min": 0.0,
+    "max": 15.0,
+    "default": 9.0,
+    "name": "heating-curve-climate-system-4-40024",
+    "write": true
+  },
+  "40028": {
+    "title": "Heating offset climate system 4",
+    "factor": 1,
+    "size": "s8",
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "heating-offset-climate-system-4-40028",
+    "write": true
+  },
+  "40032": {
+    "title": "Min supply climate system 4",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "min": 50.0,
+    "max": 800.0,
+    "default": 200.0,
+    "name": "min-supply-climate-system-4-40032",
+    "write": true
+  },
+  "40036": {
+    "title": "Max supply climate system 4",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "min": 50.0,
+    "max": 800.0,
+    "default": 600.0,
+    "name": "max-supply-climate-system-4-40036",
+    "write": true
+  },
+  "40049": {
+    "title": "External adjustment climate system 4",
+    "factor": 1,
+    "size": "s8",
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "external-adjustment-climate-system-4-40049",
+    "write": true
+  },
+  "40053": {
+    "title": "External adjustment with room sensor climate system 4",
+    "factor": 10,
+    "unit": "\u00b0C",
+    "size": "s16",
+    "min": 50.0,
+    "max": 300.0,
+    "default": 200.0,
+    "name": "external-adjustment-with-room-sensor-climate-system-4-40053",
+    "write": true
+  },
+  "40146": {
+    "title": "Climate system 4 shunt amplification",
+    "factor": 10,
+    "size": "s8",
+    "min": 1.0,
+    "max": 100.0,
+    "default": 10.0,
+    "name": "climate-system-4-shunt-amplification-40146",
+    "write": true
+  },
+  "40149": {
+    "title": "Climate system 4 shunt wait time",
+    "factor": 1,
+    "unit": "s",
+    "size": "s16",
+    "min": 10.0,
+    "max": 300.0,
+    "default": 30.0,
+    "name": "climate-system-4-shunt-wait-time-40149",
+    "write": true
+  },
+  "40719": {
+    "title": "Min. supply temp. cooling climate system 3",
+    "factor": 1,
+    "unit": "\u00b0C",
+    "size": "s8",
+    "min": -5.0,
+    "max": 30.0,
+    "default": 18.0,
+    "name": "min-supply-temp-cooling-climate-system-3-40719",
+    "write": true
+  },
+  "40720": {
+    "title": "Min. supply temp. cooling climate system 2",
+    "factor": 1,
+    "unit": "\u00b0C",
+    "size": "s8",
+    "min": -5.0,
+    "max": 30.0,
+    "default": 18.0,
+    "name": "min-supply-temp-cooling-climate-system-2-40720",
+    "write": true
+  },
+  "40724": {
+    "title": "Cooling connected, climate system 4",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "cooling-connected-climate-system-4-40724",
+    "write": true
+  },
+  "40725": {
+    "title": "Cooling connected, climate system 3",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "cooling-connected-climate-system-3-40725",
+    "write": true
+  },
+  "40726": {
+    "title": "Cooling connected, climate system 2",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "name": "cooling-connected-climate-system-2-40726",
+    "write": true
+  },
+  "40930": {
+    "title": "Heating connected, climate system 4",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0,
+    "name": "heating-connected-climate-system-4-40930",
+    "write": true
+  },
+  "40931": {
+    "title": "Heating connected, climate system 3",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0,
+    "name": "heating-connected-climate-system-3-40931",
+    "write": true
+  },
+  "40932": {
+    "title": "Heating connected, climate system 2",
+    "factor": 1,
+    "size": "u8",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 1.0,
+    "name": "heating-connected-climate-system-2-40932",
+    "write": true
+  },
+  "40966": {
+    "title": "Cooling curve climate system 3",
+    "factor": 1,
+    "size": "s8",
+    "min": 0.0,
+    "max": 9.0,
+    "default": 0.0,
+    "name": "cooling-curve-climate-system-3-40966",
+    "write": true
+  },
+  "40967": {
+    "title": "Cooling curve climate system 2",
+    "factor": 1,
+    "size": "s8",
+    "min": 0.0,
+    "max": 9.0,
+    "default": 0.0,
+    "name": "cooling-curve-climate-system-2-40967",
+    "write": true
+  },
+  "40974": {
+    "title": "Cooling offset climate system 3",
+    "factor": 1,
+    "size": "s8",
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "cooling-offset-climate-system-3-40974",
+    "write": true
+  },
+  "40975": {
+    "title": "Cooling offset climate system 2",
+    "factor": 1,
+    "size": "s8",
+    "min": -10.0,
+    "max": 10.0,
+    "default": 0.0,
+    "name": "cooling-offset-climate-system-2-40975",
+    "write": true
+  },
   "42979": {
     "title": "Room sensor 1 used for heating/cooling",
     "size": "u8",

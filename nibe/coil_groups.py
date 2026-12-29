@@ -419,6 +419,21 @@ _HEATING_CURVE_COILGROUPS_S = {
         supply_temperature=30004,
         return_temperature=30077,
     ),
+    "s4": HeatingCurveCoilGroup(
+        name="Heating Curve S4",
+        curve=40024,
+        offset=40028,
+        min_supply=40032,
+        max_supply=40036,
+        use_room_sensor=40200,
+        room_setpoint=40204,
+        room_factor=40208,
+        room_temperature=30114,
+        calculated_supply=31015,
+        outdoor_temperature=30038,
+        supply_temperature=30003,
+        return_temperature=30076,
+    ),
 }
 
 HEATING_CURVE_COILGROUPS = {
