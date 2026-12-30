@@ -1095,5 +1095,23 @@
         "nature": "total_increasing"
       }
     }
+  },
+  {
+    "description": "Holiday heating curve offset - F1x45",
+    "files": [
+      "f1145_f1245_f1345_f1355.json"
+    ],
+    "data": {
+      "48046": {
+        "title": "Heat Offset Holiday",
+        "info": "Heating curve offset during the holiday schedule",
+        "size": "s16",
+        "factor": 1,
+        "min": -10.0,
+        "max": 10.0,
+        "name": "heat-offset-holiday-48046",
+        "write": true
+      }
+    }
   }
 ]

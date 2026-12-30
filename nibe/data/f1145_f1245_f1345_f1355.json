@@ -15226,5 +15226,15 @@
       "3": "Fan mode 3",
       "4": "Fan mode 4"
     }
+  },
+  "48046": {
+    "title": "Heat Offset Holiday",
+    "info": "Heating curve offset during the holiday schedule",
+    "size": "s16",
+    "factor": 1,
+    "min": -10.0,
+    "max": 10.0,
+    "name": "heat-offset-holiday-48046",
+    "write": true
   }
 }
